@@ -16,6 +16,7 @@ dependencies = [
 
 [project.optional-dependencies]
 fast = ["tokenizers>=0.19,<1.0"]
+fast-cpu = ["numba>=0.60", "numpy>=1.26"]
 figures = ["matplotlib>=3.8", "numpy>=1.26"]
 dev = ["pytest>=8.0"]
 

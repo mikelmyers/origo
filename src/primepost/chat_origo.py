@@ -5,10 +5,10 @@ Lets you chat directly with `Origo v0.1` on Windows/Linux/macOS CPU (or CUDA), i
 real multi-turn tool calling (`calculate`, `notes_search`, `notes_add`, `unit_convert`) with
 prefix KV-cache reuse.
 
-Example:
-    python -m primepost.chat_origo \
-      --weights ./weights/origo_v0.1_bf16.pt \
-      --tokenizer ./weights/primetok-d0-64k.json
+Example (Windows):
+    py -3.13 gen7/primepost/chat_origo.py ^
+      --weights .\weights\origo_v0.1_bf16.pt ^
+      --tokenizer .\weights\primetok-d0-64k.json
 """
 from __future__ import annotations
 
@@ -224,8 +224,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--weights", type=Path, required=True)
     ap.add_argument("--tokenizer", type=Path, required=True)
     ap.add_argument("--device", default="auto", choices=("auto", "cpu", "cuda"))
-    ap.add_argument("--dtype", default="bf16", choices=("bf16", "fp32"))
-    ap.add_argument("--threads", type=int, default=8)
+    ap.add_argument("--dtype", default="bf16", choices=("bf16", "fp32", "q8"))
+    ap.add_argument("--threads", type=int, default=0)
     ap.add_argument("--max-tokens", type=int, default=512)
     ap.add_argument("--temperature", type=float, default=0.3)
     ap.add_argument("--top-p", type=float, default=0.95)

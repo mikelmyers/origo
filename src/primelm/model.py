@@ -269,6 +269,7 @@ class Cache:
         self.doc: torch.Tensor | None = None
         self.pos_offset: torch.Tensor | None = None
         self.length = 0
+        self._single_doc = True
         if (
             max_len is not None
             and batch_size is not None
@@ -342,6 +343,7 @@ class Cache:
         self.length = new_length
         if new_length == 0:
             self.pos_offset = None
+            self._single_doc = True
 
     def reset(self) -> None:
         """Reset active length to 0 while keeping any static pre-allocated buffers."""
@@ -439,19 +441,22 @@ class Attention(nn.Module):
             k, v = cache.update(layer, k, v)
         rep = c.n_heads // c.n_kv_heads
         mask = allowed["local" if self.local else "global"]
+        if self.local and c.sliding_window and mask is None and cache is not None and t == 1 and k.shape[2] > c.sliding_window:
+            k = k[:, :, -c.sliding_window:]
+            v = v[:, :, -c.sliding_window:]
         if self.attn_backend == "flex" and cache is None and mask is not None and not isinstance(mask, torch.Tensor):
             out = _get_flex_attention()(q, k, v, block_mask=mask, enable_gqa=(rep > 1))
         else:
             use_gqa = rep > 1 and (mask is None or isinstance(mask, torch.Tensor))
             if use_gqa:
                 if mask is None:
-                    out = F.scaled_dot_product_attention(q, k, v, is_causal=True, enable_gqa=True)
+                    out = F.scaled_dot_product_attention(q, k, v, is_causal=(t > 1), enable_gqa=True)
                 else:
                     out = F.scaled_dot_product_attention(q, k, v, attn_mask=mask, enable_gqa=True)
             else:
                 k_att, v_att = k.repeat_interleave(rep, dim=1), v.repeat_interleave(rep, dim=1)
                 if mask is None:
-                    out = F.scaled_dot_product_attention(q, k_att, v_att, is_causal=True)
+                    out = F.scaled_dot_product_attention(q, k_att, v_att, is_causal=(t > 1))
                 else:
                     out = F.scaled_dot_product_attention(q, k_att, v_att, attn_mask=mask)
         if self.gate is not None:
@@ -638,11 +643,46 @@ class ExpertFFN(nn.Module):
         y = y[back].view(n, k, -1)
         return (y * weights.unsqueeze(-1)).sum(dim=1).to(flat.dtype), counts.to(torch.float32), "triton"
 
+    def _decode_one(self, flat: torch.Tensor, top_i: torch.Tensor, weights: torch.Tensor) -> torch.Tensor:
+        """Fast single-token MoE inference path (n == 1, no grad).
+
+        - CUDA: zero-sync static-shape ``index_select`` + ``torch.bmm`` over the ``k`` active
+          experts (CUDA-Graph / ``torch.compile`` friendly, avoids ``BLOCK_M=64`` Triton padding
+          and ``argsort``/``scatter`` overhead).
+        - CPU: direct ``F.linear`` over the ``k`` selected expert views (avoids 47-expert loop,
+          ``unbind(0)``, and ``nonzero()`` calls, and avoids copying expert weights into a new
+          tensor).
+        """
+        idx = top_i[0]
+        w0 = weights[0]
+        if flat.is_cuda:
+            w_gu = self.gate_up.index_select(0, idx)
+            w_dn = self.down.index_select(0, idx)
+            x_k = flat.expand(idx.shape[0], -1).unsqueeze(-1)
+            g, u = torch.bmm(w_gu, x_k).squeeze(-1).chunk(2, dim=-1)
+            y = torch.bmm(w_dn, (F.silu(g) * u).unsqueeze(-1)).squeeze(-1)
+            return (y * w0.unsqueeze(-1)).sum(dim=0, keepdim=True).to(flat.dtype)
+        acc: torch.Tensor | None = None
+        for j, e_id in enumerate(idx.tolist()):
+            g, u = F.linear(flat, self.gate_up[e_id]).chunk(2, dim=-1)
+            y = F.linear(F.silu(g) * u, self.down[e_id])
+            term = y * w0[j]
+            acc = term if acc is None else acc + term
+        assert acc is not None
+        return acc.to(flat.dtype)
+
     def _route_logits(self, flat: torch.Tensor) -> torch.Tensor:
         """Compute float32 router logits through ``self.router`` so hooks fire in both fp32 and bf16."""
         return self.router(flat.float())
 
-    def forward(self, z: torch.Tensor, k: int | None = None, *, _eager: bool = False):
+    def forward(
+        self,
+        z: torch.Tensor,
+        k: int | None = None,
+        *,
+        _eager: bool = False,
+        collect_stats: bool = True,
+    ):
         c = self.c
         k = c.k_active if k is None else int(k)
         if not 1 <= k <= c.n_experts:
@@ -653,7 +693,7 @@ class ExpertFFN(nn.Module):
             scores = self._route_logits(flat)
             if c.router_activation == "sigmoid":
                 probs = scores.sigmoid()                              # [N, E] in (0, 1), non-competing
-                norm_probs = probs / probs.sum(dim=-1, keepdim=True).clamp_min(1e-9)
+                norm_probs = probs / probs.sum(dim=-1, keepdim=True).clamp_min(1e-9) if collect_stats else probs
             else:
                 probs = scores.softmax(dim=-1)                        # [N, E]
                 norm_probs = probs
@@ -663,7 +703,19 @@ class ExpertFFN(nn.Module):
             else:
                 top_p, top_i = probs.topk(k, dim=-1)                  # [N, k]
             weights = (top_p / top_p.sum(dim=-1, keepdim=True).clamp_min(1e-9)).to(z.dtype)
-        if self.kernel == "triton":
+        if flat.shape[0] == 1 and not torch.is_grad_enabled():
+            out = self._decode_one(flat, top_i, weights)
+            self.last_kernel = "decode-one"
+            if not collect_stats:
+                routed_out = out.view(b, t, d)
+                if self.shared is not None:
+                    shared = PrimeLM._unwrap_submod(self.shared) if _eager else self.shared
+                    shared_out, _ = shared(z)
+                    routed_out = routed_out + shared_out
+                return routed_out, None
+            counts = flat.new_zeros(c.n_experts, dtype=torch.float32)
+            counts.scatter_add_(0, top_i[0], torch.ones(k, device=flat.device, dtype=torch.float32))
+        elif self.kernel == "triton":
             out, counts, self.last_kernel = self._triton_grouped(flat, top_i, weights)
         elif self.kernel == "grouped_mm":
             out, counts, self.last_kernel = self._grouped_mm(flat, top_i, weights)
@@ -685,6 +737,13 @@ class ExpertFFN(nn.Module):
                 y = F.linear(F.silu(g) * u, down[e])
                 out.index_add_(0, rows, y * weights[rows, slot][:, None])
                 counts[e] = rows.numel()
+        if not collect_stats and not torch.is_grad_enabled():
+            routed_out = out.view(b, t, d)
+            if self.shared is not None:
+                shared = PrimeLM._unwrap_submod(self.shared) if _eager else self.shared
+                shared_out, _ = shared(z)
+                routed_out = routed_out + shared_out
+            return routed_out, None
         load = counts / counts.sum().clamp_min(1.0)                   # share of routed tokens
         importance = norm_probs.mean(dim=0)                           # mean normalized router probability
         # zero when every expert has equal load and equal mean probability, positive otherwise
@@ -715,23 +774,26 @@ class Block(nn.Module):
         self.layer = layer
 
     @torch.compiler.disable
-    def _forward_cached(self, x, cos, sin, allowed, cache, k, positions=None):
+    def _forward_cached(self, x, cos, sin, allowed, cache, k, positions=None, *, collect_stats: bool = True):
         pre_attn = PrimeLM._unwrap_submod(self.pre_attn)
         attn = PrimeLM._unwrap_submod(self.attn)
         pre_ffn = PrimeLM._unwrap_submod(self.pre_ffn)
         ffn = PrimeLM._unwrap_submod(self.ffn)
         x = x + attn(pre_attn(x), cos, sin, allowed, cache, self.layer, positions=positions)
         if isinstance(ffn, ExpertFFN):
-            y, stats = ffn(pre_ffn(x), k, _eager=True)
+            y, stats = ffn(pre_ffn(x), k, _eager=True, collect_stats=collect_stats)
         else:
             y, stats = ffn(pre_ffn(x), k)
         return x + y, stats
 
-    def forward(self, x, cos, sin, allowed, cache, k, positions=None):
+    def forward(self, x, cos, sin, allowed, cache, k, positions=None, *, collect_stats: bool = True):
         if cache is not None:
-            return self._forward_cached(x, cos, sin, allowed, cache, k, positions=positions)
+            return self._forward_cached(x, cos, sin, allowed, cache, k, positions=positions, collect_stats=collect_stats)
         x = x + self.attn(self.pre_attn(x), cos, sin, allowed, cache, self.layer, positions=positions)
-        y, stats = self.ffn(self.pre_ffn(x), k)
+        if isinstance(self.ffn, ExpertFFN):
+            y, stats = self.ffn(self.pre_ffn(x), k, collect_stats=collect_stats)
+        else:
+            y, stats = self.ffn(self.pre_ffn(x), k)
         return x + y, stats
 
 
@@ -832,6 +894,20 @@ class PrimeLM(nn.Module):
         self.attn_backend = "sdpa"   # "sdpa" (default) or "flex" (Triton block-sparse FlashAttention)
         self.loss_backend = "auto"   # "auto" (LossInPieces when loss_chunk>0), or "liger" (Triton fused linear+CE)
         self._liger_ce = None
+        self._rope_cache: tuple[torch.device, torch.dtype, torch.Tensor, torch.Tensor] | None = None
+
+    def _rope_for(self, positions: torch.Tensor, hw: torch.Tensor | None, dtype: torch.dtype):
+        """Fast cached RoPE cos/sin lookup for text sequences (hw is None)."""
+        if hw is not None:
+            return rope_tables(self.config, positions, hw, dtype)
+        rc = self._rope_cache
+        dev = positions.device
+        if rc is None or rc[0] != dev or rc[1] != dtype:
+            seq_all = torch.arange(self.config.max_seq_len, device=dev, dtype=torch.long)[None, :]
+            cos_all, sin_all = rope_tables(self.config, seq_all, None, dtype)
+            rc = (dev, dtype, cos_all[0, 0], sin_all[0, 0])  # [max_seq_len, hd]
+            self._rope_cache = rc
+        return rc[2][positions][:, None], rc[3][positions][:, None]
 
     @staticmethod
     def _unwrap_submod(mod: nn.Module) -> nn.Module:
@@ -953,6 +1029,15 @@ class PrimeLM(nn.Module):
             base = torch.zeros(b, 1, dtype=torch.long, device=input_ids.device)
         doc_new = base + starts.cumsum(dim=1)
         doc_all = cache.update_doc(doc_new) if cache is not None else doc_new
+        if cache is not None and not input_ids.is_cuda:
+            if past == 0:
+                cache._single_doc = bool((doc_all == doc_all[:, :1]).all())
+            elif cache._single_doc and bool((starts != 0).any()):
+                cache._single_doc = False
+            if t == 1 and pos_offset is None and (not c.doc_mask or cache._single_doc):
+                return {"global": None, "local": None}
+        elif cache is not None and t == 1 and pos_offset is None and not c.doc_mask:
+            return {"global": None, "local": None}
 
         if self.attn_backend == "flex" and cache is None and input_ids.is_cuda:
             from torch.nn.attention.flex_attention import create_block_mask
@@ -1040,7 +1125,8 @@ class PrimeLM(nn.Module):
                 pos_offset: torch.Tensor | None = None,
                 *,
                 return_logits: bool = True,
-                return_hidden: bool = False) -> dict:
+                return_hidden: bool = False,
+                collect_stats: bool = True) -> dict:
         """``loss_chunk`` above zero computes the loss that many positions at a time and returns
         no logits (see ``LossInPieces``).
 
@@ -1083,11 +1169,11 @@ class PrimeLM(nn.Module):
             x = self._write(x, self.patch_in, patches, patch_at, "patch")
         if sensors is not None:
             x = self._write(x, self.sensor_in, sensors, sensor_at, "sensor")
-        cos, sin = rope_tables(c, positions, hw, x.dtype)
+        cos, sin = self._rope_for(positions, hw, x.dtype)
         allowed = self._masks(input_ids, cache, pos_offset=pos_offset)
         layer_stats = []
         for block in self.blocks:
-            x, stats = block(x, cos, sin, allowed, cache, k, positions=positions)
+            x, stats = block(x, cos, sin, allowed, cache, k, positions=positions, collect_stats=collect_stats)
             if stats is not None:
                 layer_stats.append(stats)
         if cache is not None:

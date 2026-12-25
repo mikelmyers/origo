@@ -1,6 +1,6 @@
 # Primordia Origo v0.1
 
-**A from-scratch 1.34B / 311M-active Sparse Mixture-of-Experts language model trained on 112B non-synthetic human tokens for ~\$975. Runs at 13–24 tok/s on pure CPU in 2.50 GiB RAM.**
+**A from-scratch 1.34B / 311M-active Sparse Mixture-of-Experts language model trained on 112B non-synthetic human tokens for ~$975. Runs at up to 60 tok/s on pure CPU (`--dtype q8`, 1.3 GiB RAM) and 320 tok/s on a single RTX 4090 (CUDA Graph BF16, 2.51 GiB VRAM).**
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-myers092%2Forigo--v0.1-yellow.svg)](https://huggingface.co/myers092/origo-v0.1)
@@ -13,21 +13,24 @@ Origo v0.1 is the first full-scale proof run of the Primordia Gen 7 (`PrimeLM`) 
 ## Run Origo v0.1 on Your CPU in 60 Seconds (Zero GPU Required)
 
 ```bash
-# 1. Clone and install (requires Python >=3.10 and PyTorch; optional Rust tokenizers for faster prefill)
+# 1. Clone and install (Python >=3.10 + PyTorch; optional `fast-cpu` adds 60 tok/s Numba Q8_0 CPU backend)
 git clone https://github.com/mikelmyers/origo.git && cd origo
-pip install -e ".[fast]"
+pip install -e ".[fast,fast-cpu]"
 
 # 2. Download BF16 weights (2.50 GiB) + tokenizer (2.2 MB) from Hugging Face
 huggingface-cli download myers092/origo-v0.1 origo_v0.1_bf16.pt primetok-d0-64k.json --local-dir ./weights
 
-# 3. Interactive chat on CPU (13–24 tok/s, 2.50 GiB RAM, live <|think_start|> reasoning traces)
-origo-chat --weights ./weights/origo_v0.1_bf16.pt --tokenizer ./weights/primetok-d0-64k.json --device cpu --dtype bf16 --threads 8
+# 3. Interactive chat on CPU — fast Q8_0 mode (~60 tok/s on 6-core Intel i5-8400, ~1.3 GiB RAM, ΔBPB = -0.00095 vs BF16)
+origo-chat --weights ./weights/origo_v0.1_bf16.pt --tokenizer ./weights/primetok-d0-64k.json --device cpu --dtype q8
+
+# Or zero-extra-dependency pure PyTorch BF16 (CPU or GPU — auto-uses CUDA Graphs on CUDA for ~320 tok/s on RTX 4090)
+origo-chat --weights ./weights/origo_v0.1_bf16.pt --tokenizer ./weights/primetok-d0-64k.json --device auto --dtype bf16
 ```
 
-Or launch a local **OpenAI-compatible `/v1/chat/completions` server** (with multi-turn prefix KV-cache reuse):
+Or launch a local **OpenAI-compatible `/v1/chat/completions` server** (with multi-turn prefix KV-cache reuse, automatic CUDA Graph decode on GPU, and `--dtype q8` on CPU):
 
 ```bash
-origo-serve --weights ./weights/origo_v0.1_bf16.pt --tokenizer ./weights/primetok-d0-64k.json --host 127.0.0.1 --port 8090 --device cpu --dtype bf16 --threads 8
+origo-serve --weights ./weights/origo_v0.1_bf16.pt --tokenizer ./weights/primetok-d0-64k.json --host 127.0.0.1 --port 8090 --device cpu --dtype q8
 ```
 
 ---

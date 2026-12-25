@@ -18,8 +18,8 @@ Features:
 
 Example:
     python -m primepost.serve_origo \
-      --weights ./weights/origo_v0.1_bf16.pt \
-      --tokenizer ./weights/primetok-d0-64k.json \
+      --weights /data/weights/origo/v0.1/origo_v0.1_bf16.pt \
+      --tokenizer /data/weights/origo/v0.1/primetok-d0-64k.json \
       --host 127.0.0.1 --port 8090 --model-name origo-v0.1
 """
 from __future__ import annotations
@@ -30,6 +30,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import os
 import re
+import shutil
 import sys
 import threading
 import time
@@ -60,8 +61,6 @@ from primepost.format import (
     encode_with_specials,
     make_fast_encode,
 )
-
-
 def _strip_orig_mod(sd: dict[str, torch.Tensor]) -> dict[str, torch.Tensor]:
     return {PrimeLM._strip_orig_mod(k): v for k, v in sd.items()}
 
@@ -399,17 +398,21 @@ class OrigoEngine:
         *,
         device: str = "auto",
         dtype: str = "bf16",
-        num_threads: int = 8,
+        num_threads: int = 0,
         max_cache_len: int | None = None,
+        use_cuda_graph: bool = True,
     ) -> None:
         if device == "auto":
             self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
         else:
             self.device = torch.device(device)
-        if self.device.type == "cpu" and num_threads > 0:
-            torch.set_num_threads(int(num_threads))
+        if self.device.type == "cpu":
+            eff_threads = int(num_threads) if num_threads > 0 else min(8, os.cpu_count() or 4)
+            torch.set_num_threads(eff_threads)
 
-        self.use_bf16 = dtype.strip().lower() in ("bf16", "bfloat16")
+        dtype_norm = dtype.strip().lower()
+        self.use_q8 = dtype_norm in ("q8", "int8", "q8_0")
+        self.use_bf16 = dtype_norm in ("bf16", "bfloat16")
         self.tok = Tokenizer.load(Path(tokenizer_path))
         self.fast_enc = make_fast_encode(self.tok)
 
@@ -420,6 +423,35 @@ class OrigoEngine:
             cfg = _config_from_dict(raw["config"])
         else:
             raise ValueError(f"Expected wrapped PrimeLM checkpoint with 'model' and 'config' in {weights_path}")
+
+        self.max_seq_len = int(min(cfg.max_seq_len, max_cache_len)) if max_cache_len else int(cfg.max_seq_len)
+        self.q8_runtime = None
+        if self.use_q8:
+            if self.device.type != "cpu":
+                raise ValueError("dtype='q8' is a CPU-only backend; use --device cpu or --dtype bf16 on CUDA.")
+            from primepost.cpu_q8 import OrigoCPUQ8Runtime
+
+            tmp_model = PrimeLM(cfg).to(torch.bfloat16)
+            for name, mod in tmp_model.named_modules():
+                if "router" in name or "norm" in name.lower():
+                    mod.to(torch.float32)
+            missing, unexpected = tmp_model.load_clean_state_dict(sd, strict=False)
+            bad_missing = [k for k in missing if not k.endswith(("cos", "sin"))]
+            if bad_missing or unexpected:
+                raise RuntimeError(f"Checkpoint mismatch: missing={bad_missing[:4]}, unexpected={unexpected[:4]}")
+            tmp_model.eval()
+            self.q8_runtime = OrigoCPUQ8Runtime(tmp_model, max_seq_len=self.max_seq_len, num_threads=num_threads)
+            del tmp_model, sd, raw
+            self.model = None
+            self.head_w = None
+            self.model_dtype = torch.float32
+            self.use_cuda_autocast = False
+            self.kv_dtype = torch.float32
+            self._cache = None
+            self._cached_ids = []
+            self._lock = threading.Lock()
+            self.load_seconds = round(time.monotonic() - t0, 2)
+            return
 
         self.model = PrimeLM(cfg)
         if self.use_bf16:
@@ -433,13 +465,19 @@ class OrigoEngine:
             raise RuntimeError(f"Checkpoint mismatch: missing={bad_missing[:4]}, unexpected={unexpected[:4]}")
         self.model = self.model.to(self.device)
         self.model.eval()
+        has_cc = bool(shutil.which("gcc") or shutil.which("cc") or os.environ.get("CC"))
         self.model.set_backends(
-            expert_kernel="triton" if self.device.type == "cuda" else "loop",
+            expert_kernel=("triton" if has_cc else "grouped") if self.device.type == "cuda" else "loop",
             attn_backend="sdpa",
             loss_backend="auto",
         )
         self.head_w = PrimeLM._unwrap_submod(self.model.head).weight
-        self.max_seq_len = int(min(cfg.max_seq_len, max_cache_len)) if max_cache_len else int(cfg.max_seq_len)
+        self.model_dtype = torch.bfloat16 if self.use_bf16 else torch.float32
+        if self.head_w.dtype != self.model_dtype:
+            self.head_w = self.head_w.to(self.model_dtype)
+        self.use_cuda_autocast = self.device.type == "cuda" and self.use_bf16
+        self.use_cuda_graph = bool(use_cuda_graph) and self.device.type == "cuda"
+        self._cuda_graph_decoder: Any = None
         self.kv_dtype = torch.bfloat16 if self.use_bf16 else torch.float32
         self._cache: Cache | None = None
         self._cached_ids: list[int] = []
@@ -501,7 +539,6 @@ class OrigoEngine:
         """Yield token events (`type='token'`) and a final summary event (`type='done'`)."""
         with self._lock:
             t_start = time.monotonic()
-            cache = self._ensure_cache()
             if len(prompt_ids) >= self.max_seq_len:
                 prompt_ids = [prompt_ids[0], *prompt_ids[-(self.max_seq_len - 2) :]]
             eff_max = max(1, min(int(max_new_tokens), self.max_seq_len - len(prompt_ids)))
@@ -513,7 +550,6 @@ class OrigoEngine:
             while common < limit and self._cached_ids[common] == prompt_ids[common]:
                 common += 1
 
-            cache.truncate(common)
             self._cached_ids = self._cached_ids[:common]
             to_prefill = prompt_ids[common:]
 
@@ -522,14 +558,39 @@ class OrigoEngine:
                 rng = torch.Generator(device=self.device)
                 rng.manual_seed(int(seed))
 
-            x = torch.tensor([to_prefill], dtype=torch.long, device=self.device)
-            with torch.inference_mode():
-                with torch.amp.autocast(self.device.type, dtype=torch.bfloat16, enabled=self.use_bf16):
-                    out = self.model(x, cache=cache, mtp_active=False, return_logits=False, return_hidden=True)
-                    h_last = out["hidden"][0, -1, :]
-                    logits = F.linear(h_last, self.head_w.to(h_last.dtype)).float()
+            if self.q8_runtime is not None:
+                self.q8_runtime.truncate(common)
+                logits_np = self.q8_runtime.prefill(to_prefill)
+                logits = torch.from_numpy(logits_np)
+                cache = None
+            else:
+                cache = self._ensure_cache()
+                cache.truncate(common)
+                x = torch.tensor([to_prefill], dtype=torch.long, device=self.device)
+                with torch.inference_mode():
+                    with torch.amp.autocast("cuda", dtype=torch.bfloat16, enabled=self.use_cuda_autocast):
+                        out = self.model(
+                            x, cache=cache, mtp_active=False, return_logits=False, return_hidden=True, collect_stats=False
+                        )
+                        h_last = out["hidden"][0, -1, :]
+                        logits = F.linear(h_last, self.head_w).float()
             self._cached_ids.extend(to_prefill)
+            prefill_end_len = len(self._cached_ids)
             t_prefill = time.monotonic() - t_start
+
+            use_graph_now = False
+            if self.q8_runtime is None and self.use_cuda_graph and cache is not None:
+                has_extra_doc = len(prompt_ids) > 1 and (SPECIAL_ID["doc_start"] in prompt_ids[1:])
+                if not has_extra_doc:
+                    try:
+                        if self._cuda_graph_decoder is None or not self._cuda_graph_decoder.matches_cache(cache):
+                            from primepost.cuda_graph import CUDAGraphDecoder
+
+                            self._cuda_graph_decoder = CUDAGraphDecoder(self.model, self.head_w, cache)
+                        use_graph_now = True
+                    except Exception:
+                        self.use_cuda_graph = False
+                        use_graph_now = False
 
             stop_ids = {SPECIAL_ID["doc_end"], SPECIAL_ID["turn_end"]}
             active_stops = [s for s in stop_strings if s]
@@ -565,13 +626,32 @@ class OrigoEngine:
                 if step == eff_max - 1:
                     break
 
-                tok_t = torch.tensor([[nxt]], dtype=torch.long, device=self.device)
-                with torch.inference_mode():
-                    with torch.amp.autocast(self.device.type, dtype=torch.bfloat16, enabled=self.use_bf16):
-                        out = self.model(tok_t, cache=cache, mtp_active=False, return_logits=False, return_hidden=True)
-                        h_last = out["hidden"][0, -1, :]
-                        logits = F.linear(h_last, self.head_w.to(h_last.dtype)).float()
+                if self.q8_runtime is not None:
+                    logits_np = self.q8_runtime.step(nxt, compute_logits=True)
+                    assert logits_np is not None
+                    logits = torch.from_numpy(logits_np)
+                elif use_graph_now and self._cuda_graph_decoder is not None:
+                    pos_now = len(self._cached_ids)
+                    logits = self._cuda_graph_decoder.step(nxt, pos_now)
+                else:
+                    tok_t = torch.tensor([[nxt]], dtype=torch.long, device=self.device)
+                    with torch.inference_mode():
+                        with torch.amp.autocast("cuda", dtype=torch.bfloat16, enabled=self.use_cuda_autocast):
+                            out = self.model(
+                                tok_t,
+                                cache=cache,
+                                mtp_active=False,
+                                return_logits=False,
+                                return_hidden=True,
+                                collect_stats=False,
+                            )
+                            h_last = out["hidden"][0, -1, :]
+                            logits = F.linear(h_last, self.head_w).float()
                 self._cached_ids.append(nxt)
+
+            if use_graph_now and cache is not None and cache.doc is not None and len(self._cached_ids) > prefill_end_len:
+                fill_doc = cache.doc[0, prefill_end_len - 1] if prefill_end_len > 0 else 1
+                cache.doc[0, prefill_end_len : len(self._cached_ids)].fill_(fill_doc)
 
             t_dec = max(1e-6, time.monotonic() - t_dec0)
             decoded = decode_with_specials(self.tok, gen_ids)
@@ -806,10 +886,11 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--port", type=int, default=8090)
     ap.add_argument("--model-name", default="origo-v0.1")
     ap.add_argument("--device", default="auto", choices=("auto", "cpu", "cuda"))
-    ap.add_argument("--dtype", default="bf16", choices=("bf16", "fp32"))
-    ap.add_argument("--threads", type=int, default=8)
+    ap.add_argument("--dtype", default="bf16", choices=("bf16", "fp32", "q8"))
+    ap.add_argument("--threads", type=int, default=0, help="CPU threads (0 = auto, capped at 8)")
     ap.add_argument("--max-cache-len", type=int, default=4096)
     ap.add_argument("--rep-penalty", type=float, default=1.05)
+    ap.add_argument("--no-cuda-graph", action="store_true", help="Disable automatic CUDA Graph decode on GPU")
     args = ap.parse_args(argv)
 
     print(
@@ -823,6 +904,7 @@ def main(argv: list[str] | None = None) -> int:
         dtype=args.dtype,
         num_threads=args.threads,
         max_cache_len=args.max_cache_len,
+        use_cuda_graph=not args.no_cuda_graph,
     )
     print(
         f"[origo-server] Ready in {engine.load_seconds}s on {engine.device} "
