@@ -1,0 +1,5802 @@
+[
+  {
+    "step": 3000,
+    "timestamp": 1797815623.6600287,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.9378554279750622,
+    "macro_bpb": 0.9425457848868832,
+    "documents": 431,
+    "bytes": 1226567,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.932362311164716,
+        "standard_error": 0.023491874323119978,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 63656.387999244216
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.87978522813931,
+        "standard_error": 0.03418633430464017,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 40265.23790349209
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 1.0868479632255166,
+        "standard_error": 0.05009475799761688,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 22197.32814545979
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.2448094171154633,
+        "standard_error": 0.05529368416844802,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 81341.2883834407
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.842968626140591,
+        "standard_error": 0.039889287977677754,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 46874.405316599
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.863230156624173,
+        "standard_error": 0.022553976782218012,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 36810.218189144245
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.8137062312131745,
+        "standard_error": 0.015897117166474347,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 53705.24707851305
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.8082229583592859,
+        "standard_error": 0.06239675059408916,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 45099.186572864404
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.1241363209801194,
+        "standard_error": 0.02558852970598638,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 59863.756941344946
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.9207348111366491,
+        "standard_error": 0.05395656720715995,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 28820.68778062715
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.8072469314180799,
+        "standard_error": 0.05334243392684416,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 51412.29968724629
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 1.0214644498665284,
+        "standard_error": 0.03624944340279017,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 34868.117195149185
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 1.1034997045986636,
+        "standard_error": 0.030042905246171554,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 40709.618535643756
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.9089591921376302,
+        "standard_error": 0.03160398051732395,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 19058.155621044607
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.8349029224286775,
+        "standard_error": 0.06572558952627204,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 36661.31693588282
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.9532513293703029,
+        "standard_error": 0.033281063502655625,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 35967.57086119779
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.8393734476949728,
+        "standard_error": 0.07474007570523547,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 37354.48678232182
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.9803221263500443,
+        "standard_error": 0.05073388784884099,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 62691.36360330508
+      }
+    },
+    "best_bpb": 0.9378554279750622,
+    "best_step": 3000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 116.225
+  },
+  {
+    "step": 6000,
+    "timestamp": 1797819916.946492,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.8702910971386174,
+    "macro_bpb": 0.876333241325042,
+    "documents": 431,
+    "bytes": 1226567,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.8647780929298943,
+        "standard_error": 0.02293282556594468,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 59042.12252855279
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.8270304050841147,
+        "standard_error": 0.03309385510799997,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 37850.801478631234
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 1.0254862735917591,
+        "standard_error": 0.05019998719152634,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 20944.102665496543
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.1508338452464129,
+        "standard_error": 0.052366404416961984,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 75200.51374975222
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.7836038380166003,
+        "standard_error": 0.03902086552133968,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 43573.34635216505
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.8144294217385899,
+        "standard_error": 0.024545477943421018,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 34729.237021903835
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7610266181161423,
+        "standard_error": 0.01532862654383665,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 50228.351451010596
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6630531628187226,
+        "standard_error": 0.06744164529054533,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 36998.649925007834
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.073861699105525,
+        "standard_error": 0.024587437496444937,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 57186.47689260967
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8525348466426707,
+        "standard_error": 0.050900182443606556,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 26685.903845495697
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.7543288014718993,
+        "standard_error": 0.050910336765987385,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 48042.02641670891
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9682956824723818,
+        "standard_error": 0.03437179469096593,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 33053.17903174764
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 1.0385841338015007,
+        "standard_error": 0.029114220006120427,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 38314.79403939506
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.8500743459835717,
+        "standard_error": 0.03100378961057906,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 17823.51651795559
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.7702009594930286,
+        "standard_error": 0.0653415679240991,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 33820.197201078925
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8947604593305204,
+        "standard_error": 0.030622645995075685,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 33760.624541722216
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.7634484649714594,
+        "standard_error": 0.06821389174422747,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 33975.6108226618
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.9176672930359638,
+        "standard_error": 0.052392037482287296,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 58684.60212029949
+      }
+    },
+    "best_bpb": 0.8702910971386174,
+    "best_step": 6000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 110.434
+  },
+  {
+    "step": 9000,
+    "timestamp": 1797823451.0143096,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.8495667821056141,
+    "macro_bpb": 0.8555531042456316,
+    "documents": 431,
+    "bytes": 1226567,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.835534120037856,
+        "standard_error": 0.021600436731666367,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 57045.5106291191
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.8124265592254685,
+        "standard_error": 0.03268292681572421,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 37182.42548299425
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 1.004959179451961,
+        "standard_error": 0.048624829401071226,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 20524.86588177788
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.11594492057023,
+        "standard_error": 0.0521307697741681,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 72920.71891172016
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.7594723883852722,
+        "standard_error": 0.038745094132352415,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 42231.48460806342
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7996587383934973,
+        "standard_error": 0.02452773721731895,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 34099.37941954444
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7441765539000392,
+        "standard_error": 0.014790011588479314,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 49116.234046347934
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.7313120205299448,
+        "standard_error": 0.05214512445912471,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 40807.52336435963
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.050163485282124,
+        "standard_error": 0.023827428147551212,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 55924.473267434405
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8251920155102406,
+        "standard_error": 0.0518690675072528,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25830.023097234054
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.7111608012249803,
+        "standard_error": 0.04364490815231249,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 45292.72371983152
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9512784422678177,
+        "standard_error": 0.03420345855578685,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 32472.288403720122
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 1.008762837053559,
+        "standard_error": 0.030479879704100987,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 37214.64547588596
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.824388507006237,
+        "standard_error": 0.030141905070706076,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 17284.96129928191
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.7401984759331512,
+        "standard_error": 0.06509481002531858,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 32502.76192914017
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8750896319655012,
+        "standard_error": 0.030703299353867657,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 33018.41537258622
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.7275333054900499,
+        "standard_error": 0.06655587851659028,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 32377.2848882193
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8827038941934379,
+        "standard_error": 0.051060199067754136,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 56448.7011947485
+      }
+    },
+    "best_bpb": 0.8495667821056141,
+    "best_step": 9000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 113.032
+  },
+  {
+    "step": 12000,
+    "timestamp": 1797826933.1939256,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.8332085385661119,
+    "macro_bpb": 0.8398185643714994,
+    "documents": 431,
+    "bytes": 1226567,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.8187526484198479,
+        "standard_error": 0.021627466109439077,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 55899.76733198843
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7985602899647215,
+        "standard_error": 0.0332575344500118,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 36547.80624552571
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9904511692973936,
+        "standard_error": 0.04872941693152849,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 20228.56035144146
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.057778583889933,
+        "standard_error": 0.061532066370289074,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 69119.87622763762
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.7475631514747755,
+        "standard_error": 0.039114828168833736,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 41569.255456653795
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7870475823547401,
+        "standard_error": 0.02477491515638327,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 33561.60927580965
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.731514120874988,
+        "standard_error": 0.014666074595305074,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 48280.50357244998
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.7295255697680262,
+        "standard_error": 0.04973408252279779,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 40707.838648178644
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0155268295458995,
+        "standard_error": 0.024241079711154717,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 54079.96357447604
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8173178467470464,
+        "standard_error": 0.04967170734954569,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25583.547177445784
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.7108977838454731,
+        "standard_error": 0.046035264096896275,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 45275.972552608844
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9334559589536418,
+        "standard_error": 0.032801506519389755,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 31863.910464587265
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9904313321310445,
+        "standard_error": 0.03160715848465368,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 36538.37110130309
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.8117371422606612,
+        "standard_error": 0.03011753244531761,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 17019.700019979864
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.7254611762574478,
+        "standard_error": 0.06458698951412192,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 31855.63422162373
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8626096487317235,
+        "standard_error": 0.02868455962269293,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 32547.527299863596
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.71229139552258,
+        "standard_error": 0.06505918061597162,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 31698.97688838834
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8758119286470454,
+        "standard_error": 0.05456304830155831,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 56007.96165985805
+      }
+    },
+    "best_bpb": 0.8332085385661119,
+    "best_step": 12000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 107.611
+  },
+  {
+    "step": 15000,
+    "timestamp": 1797830568.0769424,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.8197902496944929,
+    "macro_bpb": 0.8270216153355319,
+    "documents": 431,
+    "bytes": 1226567,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.8094752482771059,
+        "standard_error": 0.020736911569474038,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 55266.35929303319
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7913286414239071,
+        "standard_error": 0.030952743135188473,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 36216.83450422225
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9794832900691746,
+        "standard_error": 0.049016046323278016,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 20004.556974220213
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0317925749234904,
+        "standard_error": 0.06872968583094839,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 67421.83681677573
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.7422362805341729,
+        "standard_error": 0.037981790728812866,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 41273.04762661603
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7774738364289387,
+        "standard_error": 0.024876892861634144,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 33153.36163326394
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7221679038781795,
+        "standard_error": 0.014720591522829599,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 47663.64594765997
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.7124880462511796,
+        "standard_error": 0.05201720344021077,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 39757.13755279568
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0140032223248923,
+        "standard_error": 0.025380353800210375,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53998.82674911937
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8076757808211834,
+        "standard_error": 0.04934385090583014,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25281.73283497896
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6912349016340807,
+        "standard_error": 0.04289217373578661,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 44023.674211639904
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9029604405624929,
+        "standard_error": 0.0313063634236606,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30822.93316055251
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9782846197303118,
+        "standard_error": 0.030873791078930794,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 36090.262210801986
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.8071389360594617,
+        "standard_error": 0.02881503271117219,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16923.28938887769
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.7173361161527141,
+        "standard_error": 0.06356227506804181,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 31498.855732028514
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8527441600630473,
+        "standard_error": 0.029488043878503137,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 32175.28794195433
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.7005390182003916,
+        "standard_error": 0.06298540260482645,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 31175.96293727027
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8480260587048496,
+        "standard_error": 0.05170124369945894,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 54231.061976826364
+      }
+    },
+    "best_bpb": 0.8197902496944929,
+    "best_step": 15000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 107.836
+  },
+  {
+    "step": 18000,
+    "timestamp": 1797834080.711501,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.8113185529569932,
+    "macro_bpb": 0.8187315597067654,
+    "documents": 431,
+    "bytes": 1226567,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.794275865616155,
+        "standard_error": 0.020628041879293586,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 54228.63201852998
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7808793750052972,
+        "standard_error": 0.03162928176242856,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 35738.60165283403
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9743946627029839,
+        "standard_error": 0.04852938155724503,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19900.628977592165
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0442217722023408,
+        "standard_error": 0.05708540852769314,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 68234.01489506855
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.7323432615522859,
+        "standard_error": 0.03802803916861722,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 40722.93298749252
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7685783971403211,
+        "standard_error": 0.024917154450629822,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 32774.03862353171
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.714145084596811,
+        "standard_error": 0.014602816640272714,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 47134.13360617309
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6699679015267945,
+        "standard_error": 0.0615557308924022,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 37384.495300807364
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0081540173730832,
+        "standard_error": 0.025362571972320863,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53687.33838511925
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.7987296297527653,
+        "standard_error": 0.049943285039152345,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25001.70190352878
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.690601320675101,
+        "standard_error": 0.044113070999488066,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 43983.322427233645
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9003704959116309,
+        "standard_error": 0.031163064046933173,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30734.524314187853
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9785442449213476,
+        "standard_error": 0.030567413292447398,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 36099.84014040656
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7929087180572537,
+        "standard_error": 0.029249842383470642,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16624.924279031915
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.7101615387630829,
+        "standard_error": 0.06434588496593012,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 31183.81376906933
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8468822979582449,
+        "standard_error": 0.029397114730842635,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 31954.1112867145
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6984435961790335,
+        "standard_error": 0.06456724180021181,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 31082.71074491756
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8335658947872432,
+        "standard_error": 0.052989161563680554,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 53306.33798095241
+      }
+    },
+    "best_bpb": 0.8113185529569932,
+    "best_step": 18000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 108.158
+  },
+  {
+    "step": 21000,
+    "timestamp": 1797837607.6855512,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.8077533390605264,
+    "macro_bpb": 0.8150839714670203,
+    "documents": 431,
+    "bytes": 1226567,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7913929023280226,
+        "standard_error": 0.021813662289270175,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 54031.79970617741
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7798527621321802,
+        "standard_error": 0.03207559913342075,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 35691.616536184294
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9693470317828771,
+        "standard_error": 0.04930839235675835,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19797.538275229104
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0463186664369573,
+        "standard_error": 0.05457432723625937,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 68371.03512989514
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.7258486632265526,
+        "standard_error": 0.03721448631681285,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 40361.79210413281
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7598322293990333,
+        "standard_error": 0.02359179334265744,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 32401.080913000955
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7090171487540721,
+        "standard_error": 0.014538833202097536,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46795.68583365638
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6619152280875944,
+        "standard_error": 0.06088874073817246,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 36935.15268057039
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0163221549228116,
+        "standard_error": 0.024498055204419462,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 54122.31712552156
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.7921226112295933,
+        "standard_error": 0.04931297622851264,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 24794.89010960726
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.679526777121364,
+        "standard_error": 0.041911679087132114,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 43278.00199810053
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9024401721212031,
+        "standard_error": 0.03145104784966641,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30805.173579212013
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9717662015152078,
+        "standard_error": 0.030325984831723562,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 35849.78881702868
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7959316990515602,
+        "standard_error": 0.029182582534387633,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16688.307148942127
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.7050134978297603,
+        "standard_error": 0.06319170209944847,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 30957.758792873512
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8385390543182547,
+        "standard_error": 0.028775802187353768,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 31639.308466526654
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.688249968006498,
+        "standard_error": 0.06404671345315834,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 30629.065529095515
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8380747181428223,
+        "standard_error": 0.05091029824889505,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 53594.676147367274
+      }
+    },
+    "best_bpb": 0.8077533390605264,
+    "best_step": 21000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 108.512
+  },
+  {
+    "step": 24000,
+    "timestamp": 1797841128.0980906,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7986403317790846,
+    "macro_bpb": 0.8069203641360295,
+    "documents": 431,
+    "bytes": 1226567,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7863559137006794,
+        "standard_error": 0.021860676395212664,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53687.90281269466
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7710530924417277,
+        "standard_error": 0.031996911704641605,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 35288.88097956715
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9591017740396145,
+        "standard_error": 0.04802705502105013,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19588.293416926117
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0373872729751608,
+        "standard_error": 0.05139360937965885,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 67787.41884192922
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.722984794691732,
+        "standard_error": 0.038914872930723314,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 40202.54283872511
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7636179363668216,
+        "standard_error": 0.025663902558522432,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 32562.51259887882
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7016912923843766,
+        "standard_error": 0.015387861559853264,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46312.1735889368
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6028296948800252,
+        "standard_error": 0.06376668518726566,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 33638.15466990417
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0185718830235864,
+        "standard_error": 0.02412127586365135,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 54242.122147114904
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.7880847861650925,
+        "standard_error": 0.05045972979687151,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 24668.498781627484
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6822708115114294,
+        "standard_error": 0.04379679574375645,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 43452.765274272206
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8996579644706603,
+        "standard_error": 0.030084921837441513,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30710.201754756403
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9629964999686672,
+        "standard_error": 0.029450283228466188,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 35526.26249151784
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7904150930019371,
+        "standard_error": 0.03043859388769314,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16572.640419892985
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6907332174395243,
+        "standard_error": 0.06407996861284629,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 30330.69920156583
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.859194709884738,
+        "standard_error": 0.02975414376845906,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 32418.67664822407
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6749385237509309,
+        "standard_error": 0.062351465847536855,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 30036.668700408973
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8126812937518283,
+        "standard_error": 0.051998154584091426,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 51970.77278046479
+      }
+    },
+    "best_bpb": 0.7986403317790846,
+    "best_step": 24000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 107.901
+  },
+  {
+    "step": 27000,
+    "timestamp": 1797844937.246124,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7935401309546037,
+    "macro_bpb": 0.8028062527346534,
+    "documents": 431,
+    "bytes": 1226567,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7820701695417092,
+        "standard_error": 0.021178508610719387,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53395.29661252758
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7726522637106924,
+        "standard_error": 0.032267907798137103,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 35362.07044619354
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9586832196786517,
+        "standard_error": 0.04782012504206907,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19579.745037749482
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0362970856680842,
+        "standard_error": 0.04992500225796123,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 67716.18123806985
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.7193597557569223,
+        "standard_error": 0.0399227915604559,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 40000.96766848813
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7567048546746818,
+        "standard_error": 0.025277578422746395,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 32267.722103558077
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7044895580973124,
+        "standard_error": 0.014831924699300404,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46496.86131251548
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6222337809041771,
+        "standard_error": 0.0601309823553117,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 34720.9109648449
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 0.980325420741508,
+        "standard_error": 0.020514502284986993,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 52205.37902335888
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.7936531468560348,
+        "standard_error": 0.04992993126700739,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 24842.798680993135
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6665566225391548,
+        "standard_error": 0.040632771287071136,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42451.95305518409
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9127331686233958,
+        "standard_error": 0.029887494401483472,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 31156.52932964915
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9680253666957652,
+        "standard_error": 0.029460834170145528,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 35711.78428665163
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7799397767967886,
+        "standard_error": 0.029507782372702632,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16353.004370063429
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6846873326905861,
+        "standard_error": 0.06378189100659981,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 30065.219118810965
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8688297013419367,
+        "standard_error": 0.030152621338246217,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 32782.21900825703
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6553450814614206,
+        "standard_error": 0.0625331399089807,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 29164.70523404772
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7879262434449397,
+        "standard_error": 0.05294394389278548,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 50387.6932823151
+      }
+    },
+    "best_bpb": 0.7935401309546037,
+    "best_step": 27000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 170.132
+  },
+  {
+    "step": 30000,
+    "timestamp": 1797848753.3842177,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7929036542954214,
+    "macro_bpb": 0.8027930483654678,
+    "documents": 431,
+    "bytes": 1226567,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.772556035716533,
+        "standard_error": 0.021311558865613412,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 52745.725746138116
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7672088265126498,
+        "standard_error": 0.03299585225907482,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 35112.93999164447
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9570091065770052,
+        "standard_error": 0.047792539792805636,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19545.553652084487
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0238673477019626,
+        "standard_error": 0.050337382199996235,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 66903.96782890738
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.7108833647030701,
+        "standard_error": 0.039180619457267384,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 39529.62653246108
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7505879342134527,
+        "standard_error": 0.025318455605489537,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 32006.881845492902
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7003859308660054,
+        "standard_error": 0.014572221086750981,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46226.018708733434
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6324183076285723,
+        "standard_error": 0.0603504703915813,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 35289.21190971319
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 0.9967008361986733,
+        "standard_error": 0.024938622345722708,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53077.42085000015
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8236918268376296,
+        "standard_error": 0.04869626965682508,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25783.064441145038
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6628114729550574,
+        "standard_error": 0.041368072379780525,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42213.43031165016
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9203584491260349,
+        "standard_error": 0.031075488706076307,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 31416.821476132223
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9647563000793509,
+        "standard_error": 0.02910765607899305,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 35591.18393273469
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.772901424170436,
+        "standard_error": 0.029075609114650368,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16205.431166745731
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6751255916580455,
+        "standard_error": 0.0636340979203035,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 29645.354714176843
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8729853088504584,
+        "standard_error": 0.0306761876223324,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 32939.016174889686
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6471353797768807,
+        "standard_error": 0.060491136520379934,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28799.350344750117
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7988914270066018,
+        "standard_error": 0.05089207602836398,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 51088.914127141456
+      }
+    },
+    "best_bpb": 0.7929036542954214,
+    "best_step": 30000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 163.249
+  },
+  {
+    "step": 33000,
+    "timestamp": 1797852738.8361251,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7950407153328747,
+    "macro_bpb": 0.8042654061161619,
+    "documents": 455,
+    "bytes": 1300565,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7864437399766175,
+        "standard_error": 0.021395312533573928,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53693.89909056937
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7671717138273393,
+        "standard_error": 0.03289712214016187,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 35111.241450846705
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.95586518304171,
+        "standard_error": 0.04888996465842057,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19522.190636331205
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0351651659052732,
+        "standard_error": 0.05215666953842916,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 67642.21665313999
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.711501332325891,
+        "standard_error": 0.03711220989720913,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 39563.98945407687
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7518228243067315,
+        "standard_error": 0.025451615716240716,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 32059.540540771777
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7057280122961278,
+        "standard_error": 0.014151619668611335,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46578.60025734775
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6336373916024386,
+        "standard_error": 0.059701526525124726,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 35357.23731658482
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0048563114752596,
+        "standard_error": 0.023686102481877358,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53511.72528495785
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.809740779523466,
+        "standard_error": 0.04914595871116795,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25346.371080591085
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6695032262159102,
+        "standard_error": 0.04279166789763254,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42639.61765370138
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9159722438823908,
+        "standard_error": 0.03205558744599315,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 31267.096521438652
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9630019865134535,
+        "standard_error": 0.03043993396711183,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 35526.46489768469
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7779992040280063,
+        "standard_error": 0.02909061886862345,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16312.31636322955
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6625862926251217,
+        "standard_error": 0.05124196141568557,
+        "documents": 24,
+        "bytes": 77409,
+        "tokens": 27005,
+        "nll_nats": 35551.61754365909
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.841370388747428,
+        "standard_error": 0.029188150848827442,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 31746.13886746646
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.8193529066736129,
+        "standard_error": 0.0370599969367631,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 34041.28556707884
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6540261673762165,
+        "standard_error": 0.0635583965732336,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 29106.009835833658
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8152978458640824,
+        "standard_error": 0.04931258216435031,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 52138.10065713637
+      }
+    },
+    "best_bpb": 0.7929036542954214,
+    "best_step": 30000,
+    "is_best": false,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 118.917
+  },
+  {
+    "step": 36000,
+    "timestamp": 1797856313.2740486,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7876263464021861,
+    "macro_bpb": 0.7974135145003342,
+    "documents": 455,
+    "bytes": 1300565,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7845824591401177,
+        "standard_error": 0.02072824367858781,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53566.82143665199
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.759682204447291,
+        "standard_error": 0.03161305095451379,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34768.468161045195
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9588230496742185,
+        "standard_error": 0.04900492460596331,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19582.600867084588
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0341514227762707,
+        "standard_error": 0.05190729910796221,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 67575.97424601391
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.7081300612218838,
+        "standard_error": 0.037969688069298964,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 39376.52538571069
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7505411363194694,
+        "standard_error": 0.025484615777202426,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 32004.886270297695
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7039149353902925,
+        "standard_error": 0.014408350301866928,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46458.93576485018
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.5717174814224872,
+        "standard_error": 0.06279297273833388,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 31902.079859229783
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0055606711653458,
+        "standard_error": 0.023680762052092824,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53549.23463013214
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.810450520817028,
+        "standard_error": 0.048941332784356646,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25368.587284409332
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6592493994318563,
+        "standard_error": 0.040095811708910974,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 41986.56739727387
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9084380321746384,
+        "standard_error": 0.03115417406310196,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 31009.913046445166
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9592847315476347,
+        "standard_error": 0.030085272281421545,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 35389.33026046859
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7723591502370853,
+        "standard_error": 0.029152292514232805,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16194.061304269588
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6555315195110051,
+        "standard_error": 0.05163191614991665,
+        "documents": 24,
+        "bytes": 77409,
+        "tokens": 27005,
+        "nll_nats": 35173.087836054256
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8311394094599635,
+        "standard_error": 0.028296795736517458,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 31360.10901241826
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.8076730321392741,
+        "standard_error": 0.037634210028100815,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 33556.02708911086
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6568543555488898,
+        "standard_error": 0.06206644363221094,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 29231.872189478698
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8127732030815961,
+        "standard_error": 0.04934645280516125,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 51976.65035994212
+      }
+    },
+    "best_bpb": 0.7876263464021861,
+    "best_step": 36000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 175.264
+  },
+  {
+    "step": 39000,
+    "timestamp": 1797859921.2639184,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.792049045903851,
+    "macro_bpb": 0.8005132744117119,
+    "documents": 455,
+    "bytes": 1300565,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7859141495057963,
+        "standard_error": 0.020302857455037626,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53657.74166969594
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7628103564931061,
+        "standard_error": 0.03155726096201305,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34911.63467747948
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9570209049456656,
+        "standard_error": 0.048259701112121585,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19545.794617030457
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0324274417871595,
+        "standard_error": 0.05173696267207519,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 67463.32179265458
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.7020439432535838,
+        "standard_error": 0.038525947821168874,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 39038.0986025493
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.751541618993825,
+        "standard_error": 0.02578643939975644,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 32047.549267245704
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7050377949509359,
+        "standard_error": 0.014098151414312874,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46533.04537323909
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6312617880083443,
+        "standard_error": 0.054822718389302805,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 35224.67762051937
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0065274821134655,
+        "standard_error": 0.023888201032032243,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53600.720321436915
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8056556221204189,
+        "standard_error": 0.048859065773113275,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25218.498163629698
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.666781948004212,
+        "standard_error": 0.042475035752290835,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42466.30368308469
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9035648067014022,
+        "standard_error": 0.0315130338420876,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30843.56345205509
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9510273641252871,
+        "standard_error": 0.029120185937755654,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 35084.70464392193
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7751246121202185,
+        "standard_error": 0.029225604932834215,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16252.044768641483
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6550810401353434,
+        "standard_error": 0.05187954829048041,
+        "documents": 24,
+        "bytes": 77409,
+        "tokens": 27005,
+        "nll_nats": 35148.91699121021
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8232625124701032,
+        "standard_error": 0.028764625663670343,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 31062.902135364853
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.8049556078005675,
+        "standard_error": 0.03646050721772976,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 33443.127486061436
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.657724435172346,
+        "standard_error": 0.06412599687980368,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 29270.59318772235
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8319887851207465,
+        "standard_error": 0.060618429043768934,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 53205.48219805507
+      }
+    },
+    "best_bpb": 0.7876263464021861,
+    "best_step": 36000,
+    "is_best": false,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 178.859
+  },
+  {
+    "step": 42000,
+    "timestamp": 1797863637.3025372,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7919680230762931,
+    "macro_bpb": 0.7995377800490472,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7866592295945682,
+        "standard_error": 0.020970457676552694,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53708.61149428391
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7618073074725437,
+        "standard_error": 0.03219852316937334,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34865.72801054529
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9565741022871461,
+        "standard_error": 0.04908258305911321,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19536.669306441487
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0348477330662595,
+        "standard_error": 0.051534564831247805,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 67621.47420393807
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.691072523217075,
+        "standard_error": 0.0390743631647584,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 38428.018020968804
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7476386071823523,
+        "standard_error": 0.025325295885896472,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31881.115419594964
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7036262506648414,
+        "standard_error": 0.014015245007561846,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46439.882347396284
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.625392120003778,
+        "standard_error": 0.05847196275955717,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 34897.14763671874
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.003277567813528,
+        "standard_error": 0.023442034193135997,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53427.65227257071
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8087976907310822,
+        "standard_error": 0.04835709029472156,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25316.8506722108
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6652811161263406,
+        "standard_error": 0.0430105924101546,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42370.71803849172
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9092419115123352,
+        "standard_error": 0.03149522502512784,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 31037.353804624505
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9522771243184602,
+        "standard_error": 0.02992355247416529,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 35130.81001260765
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7737886957538365,
+        "standard_error": 0.02880291691389506,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16224.034598077793
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6776196622737525,
+        "standard_error": 0.06239874921019362,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 29754.871534452097
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8207219867526403,
+        "standard_error": 0.028331811346069054,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30967.044373668465
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.8059993131561703,
+        "standard_error": 0.03631889408650192,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 33486.48984160882
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6507386758138137,
+        "standard_error": 0.06201181966463409,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28959.707185384083
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8158562031913732,
+        "standard_error": 0.04873175278435043,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 52173.80747358463
+      }
+    },
+    "best_bpb": 0.7876263464021861,
+    "best_step": 36000,
+    "is_best": false,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 120.186
+  },
+  {
+    "step": 45000,
+    "timestamp": 1797867158.473766,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7867897857923659,
+    "macro_bpb": 0.7951452232341845,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7824996986324614,
+        "standard_error": 0.020297748156882865,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53424.6224123057
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7569070001125505,
+        "standard_error": 0.031515134630231124,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34641.45504557672
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9541250238698707,
+        "standard_error": 0.04875552211296099,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19486.650353357298
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.029229664054135,
+        "standard_error": 0.05191621483330615,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 67254.3650180739
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.694923318454101,
+        "standard_error": 0.03919418767262962,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 38642.14667431857
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.74826043129593,
+        "standard_error": 0.025786017139916358,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31907.631501222117
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7023813744873493,
+        "standard_error": 0.014621179683106876,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46357.71954695331
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.571653790232121,
+        "standard_error": 0.06289634771664192,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 31898.525863580853
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.007655384145087,
+        "standard_error": 0.023818826105028272,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53660.78461418726
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8146161337720466,
+        "standard_error": 0.04854981015040225,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25498.978607664856
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6575780934197456,
+        "standard_error": 0.040175598622064906,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 41880.124520603174
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9039872684791784,
+        "standard_error": 0.031156978347541258,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30857.984361935894
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9510451299328692,
+        "standard_error": 0.030616098468773008,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 35085.360048945266
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7714081182293376,
+        "standard_error": 0.030007967200735862,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16174.121007542266
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6790749467173017,
+        "standard_error": 0.06264053813910718,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 29818.774346124643
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.824199876398887,
+        "standard_error": 0.028152256844147523,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 31098.2702512987
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7984158269990402,
+        "standard_error": 0.03742570053910806,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 33171.42216348598
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6480363141871104,
+        "standard_error": 0.06273380728133529,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28839.44446806445
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.811761848030383,
+        "standard_error": 0.049190394748557825,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 51911.97444827653
+      }
+    },
+    "best_bpb": 0.7867897857923659,
+    "best_step": 45000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 114.756
+  },
+  {
+    "step": 48000,
+    "timestamp": 1797870676.77414,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7902266978072489,
+    "macro_bpb": 0.7976894221519003,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7835774186576656,
+        "standard_error": 0.02053070906902077,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53498.20299708208
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7615028274627046,
+        "standard_error": 0.031039246162569322,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34851.79283677685
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9536653485394005,
+        "standard_error": 0.04877207018071452,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19477.262136701367
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0295433255774613,
+        "standard_error": 0.052030309516312205,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 67274.86103302437
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6955692819385003,
+        "standard_error": 0.03963466690220799,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 38678.0663435073
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.746129978981262,
+        "standard_error": 0.0257555599245807,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31816.783870445193
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.70272136906155,
+        "standard_error": 0.014383193260540621,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46380.159454517474
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6254733306894057,
+        "standard_error": 0.055078653711052285,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 34901.67922769244
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0067538036989476,
+        "standard_error": 0.023985016121035527,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53612.77265008339
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8084087294362289,
+        "standard_error": 0.04800907128102378,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25304.67547051089
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6639262362530515,
+        "standard_error": 0.042202454831271774,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42284.42784973449
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.902206198005401,
+        "standard_error": 0.03139607764753652,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30797.186774686914
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9482396010168372,
+        "standard_error": 0.02934653429202846,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 34981.86023695038
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.773087941561206,
+        "standard_error": 0.02901182658671973,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16209.341878568743
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6751305013252572,
+        "standard_error": 0.0629524000002485,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 29645.570301954605
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8177675435209886,
+        "standard_error": 0.02903435611339504,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30855.568897038378
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.800180913904783,
+        "standard_error": 0.036917724938529295,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 33244.755432849764
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6503884149466885,
+        "standard_error": 0.06129451473846897,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28944.119588507718
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8118262563087667,
+        "standard_error": 0.04994765515863008,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 51916.093342148946
+      }
+    },
+    "best_bpb": 0.7867897857923659,
+    "best_step": 45000,
+    "is_best": false,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 114.993
+  },
+  {
+    "step": 51000,
+    "timestamp": 1797874185.7015033,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7881485076232139,
+    "macro_bpb": 0.796629499517406,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7808554114226537,
+        "standard_error": 0.02064355121484354,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53312.359847253116
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.758751235099699,
+        "standard_error": 0.031188441646910772,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34725.86037330031
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9531158937160217,
+        "standard_error": 0.04889100643319394,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19466.040301239256
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 0.9905381305141244,
+        "standard_error": 0.0618520732044287,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 64726.091095654156
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6926589896574971,
+        "standard_error": 0.039696703431649764,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 38516.23562319439
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7450707659823967,
+        "standard_error": 0.02646709804991526,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31771.616470652898
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6977879841063087,
+        "standard_error": 0.014602780367430322,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46054.55219259491
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6441671138331204,
+        "standard_error": 0.054273033114951394,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 35944.8003182669
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.005424033048645,
+        "standard_error": 0.023843243262564238,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53541.9582252563
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8271009818275751,
+        "standard_error": 0.04728783558162723,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25889.777243107732
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6638423339932442,
+        "standard_error": 0.04058761804091127,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42279.084245494254
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9030671316023419,
+        "standard_error": 0.03122287104140763,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30826.57510392275
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9501190050319123,
+        "standard_error": 0.03011875748217017,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 35051.19403034354
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7702577326863093,
+        "standard_error": 0.029115331595443012,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16150.000863433626
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6705055342431852,
+        "standard_error": 0.06209184799235103,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 29442.483955675405
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.816857951772683,
+        "standard_error": 0.028251726519809228,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30821.24866620949
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7984804133667688,
+        "standard_error": 0.03621710693395222,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 33174.10550416822
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6535380477313897,
+        "standard_error": 0.06113478668956293,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 29084.287134369904
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8138218011948374,
+        "standard_error": 0.04911863389775087,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 52043.70795644431
+      }
+    },
+    "best_bpb": 0.7867897857923659,
+    "best_step": 45000,
+    "is_best": false,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 114.943
+  },
+  {
+    "step": 54000,
+    "timestamp": 1797877700.0149105,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7859262766725537,
+    "macro_bpb": 0.7942374555451415,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7786932046218945,
+        "standard_error": 0.020541906789185188,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53164.736682528885
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7616660639726877,
+        "standard_error": 0.03056671064455057,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34859.2637020503
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9501975521243023,
+        "standard_error": 0.04853434503134865,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19406.437313384646
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 0.9827128374292423,
+        "standard_error": 0.06563215865089947,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 64214.752241086906
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6975301951945069,
+        "standard_error": 0.03759088989439305,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 38787.10556501851
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7488526017952192,
+        "standard_error": 0.026138448867410714,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31932.88308113593
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.700760353295697,
+        "standard_error": 0.014504088886703652,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46250.730881661424
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6373923180136275,
+        "standard_error": 0.0556893272767697,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 35566.7638154724
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0105744176670843,
+        "standard_error": 0.024403068408574733,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53816.23223206346
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8078102798061806,
+        "standard_error": 0.04949608602872024,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25285.94289981688
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6685456885698295,
+        "standard_error": 0.04352206244488425,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42578.63357249138
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.9008227865159314,
+        "standard_error": 0.03161112446811471,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30749.96344356634
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9493893854159985,
+        "standard_error": 0.029800035085255284,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 35024.277361389126
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7689416054094071,
+        "standard_error": 0.028742106175909835,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16122.405610888445
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6690761640504127,
+        "standard_error": 0.06233303467887247,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 29379.719061400632
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8167597127567351,
+        "standard_error": 0.028477565673778554,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30817.541964043354
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7917337938191473,
+        "standard_error": 0.03737613118625599,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 32893.80674552293
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6518988089561761,
+        "standard_error": 0.06098195309720006,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 29011.33638362846
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.797153885943608,
+        "standard_error": 0.04879586442603145,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 50977.79879512158
+      }
+    },
+    "best_bpb": 0.7859262766725537,
+    "best_step": 54000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 115.042
+  },
+  {
+    "step": 57000,
+    "timestamp": 1797881233.8778534,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7865801925139553,
+    "macro_bpb": 0.7954425069003321,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7771616634330764,
+        "standard_error": 0.021121265808002183,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53060.17177360369
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7530607816114925,
+        "standard_error": 0.03053596741701384,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34465.42469405393
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9524102661860114,
+        "standard_error": 0.04835122190899915,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19451.628859747823
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 0.9946016388632157,
+        "standard_error": 0.059405983983707576,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 64991.618492802125
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6946084171266385,
+        "standard_error": 0.037708143648722874,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 38624.63616206404
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7487812130925301,
+        "standard_error": 0.02593179491543892,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31929.83889448181
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.699564125285778,
+        "standard_error": 0.015042230886703345,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46171.77889829127
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6243054033384299,
+        "standard_error": 0.058832370665050045,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 34836.50838224635
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0102875303495742,
+        "standard_error": 0.0245700289711693,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53800.9545897309
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8437738221183394,
+        "standard_error": 0.04484631287324284,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 26411.667714309937
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6685763497496623,
+        "standard_error": 0.04278726914288668,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42580.586335276814
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8992501511266601,
+        "standard_error": 0.03134443294729526,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30696.280875303182
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9509299303312203,
+        "standard_error": 0.03029473396752596,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 35081.11017754155
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7679154595160942,
+        "standard_error": 0.028957531171407248,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16100.890400641587
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6693090058566816,
+        "standard_error": 0.06311986791767112,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 29389.94334859167
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8138760237305726,
+        "standard_error": 0.028018123988875154,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30708.736147366788
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7938309627747655,
+        "standard_error": 0.03650180484307302,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 32980.93687799594
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6510487518375075,
+        "standard_error": 0.06081368753350692,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28973.50644334297
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8001161347780613,
+        "standard_error": 0.05057996191927878,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 51167.233893822864
+      }
+    },
+    "best_bpb": 0.7859262766725537,
+    "best_step": 54000,
+    "is_best": false,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 116.48
+  },
+  {
+    "step": 60000,
+    "timestamp": 1797884745.9419491,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7858594405064012,
+    "macro_bpb": 0.7931591616943849,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7802622440656565,
+        "standard_error": 0.020375708326896447,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53271.86175871677
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.757435183427823,
+        "standard_error": 0.03074029554680684,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34665.62847582523
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9465490025945595,
+        "standard_error": 0.0486166036339231,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19331.920864067935
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0099127881014895,
+        "standard_error": 0.053672662426119004,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 65992.11590915226
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.695784882382274,
+        "standard_error": 0.03785453632970302,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 38690.0550964389
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7356612030336526,
+        "standard_error": 0.02392187599013592,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31370.369986676596
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6990754710094432,
+        "standard_error": 0.014226940977522869,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46139.52733422569
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6340666737405013,
+        "standard_error": 0.0582727971578148,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 35381.19144339679
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.007987348737616,
+        "standard_error": 0.024003653871377113,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53678.462761676485
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8100163832532077,
+        "standard_error": 0.04862795803875616,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25354.997982658857
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6604095252800197,
+        "standard_error": 0.04203682536096177,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42060.454005521395
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8984356306616965,
+        "standard_error": 0.031014457070618954,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30668.47687778383
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9459132990294065,
+        "standard_error": 0.030374168129674542,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 34896.03976403828
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7629661054256898,
+        "standard_error": 0.028443305029944344,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15997.11724856338
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6654467612909272,
+        "standard_error": 0.06176664825818691,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 29220.34881453839
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8151881130603769,
+        "standard_error": 0.027802651387313942,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30758.243202318532
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7910541996034267,
+        "standard_error": 0.03496947899612994,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 32865.57195123753
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6446054328372859,
+        "standard_error": 0.06142419987306016,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28686.760567488764
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.8092538246582615,
+        "standard_error": 0.0514600645541699,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 51751.586958367814
+      }
+    },
+    "best_bpb": 0.7858594405064012,
+    "best_step": 60000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 117.929
+  },
+  {
+    "step": 63000,
+    "timestamp": 1797888278.0203176,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7835365550801742,
+    "macro_bpb": 0.7926024220994979,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7773172705132477,
+        "standard_error": 0.02093272834760854,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53070.795738721325
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7529890969277016,
+        "standard_error": 0.03135710175926259,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34462.14389238261
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9526378272562148,
+        "standard_error": 0.047831635734140926,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19456.276471851215
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.011445978708703,
+        "standard_error": 0.05202115295450847,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 66092.30128501252
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.683133741824371,
+        "standard_error": 0.041352430238624366,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 37986.57139391555
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7397248005770013,
+        "standard_error": 0.024906977642474976,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31543.651597676504
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7000222676215851,
+        "standard_error": 0.01444385651699844,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46202.016650440426
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6202189520516305,
+        "standard_error": 0.0598994240753259,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 34608.48265358058
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0064642435378262,
+        "standard_error": 0.02380525685384228,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53597.352670511726
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8657410761403235,
+        "standard_error": 0.042111220298056994,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 27099.28304274935
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6582715370957454,
+        "standard_error": 0.04160678250279397,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 41924.28886821376
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8967251830274452,
+        "standard_error": 0.031482723530595245,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30610.09003076724
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9456925299275807,
+        "standard_error": 0.029300248359678528,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 34887.89528889041
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7645007074845126,
+        "standard_error": 0.029139355257909484,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16029.293263841515
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6659657989818756,
+        "standard_error": 0.06256110330228508,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 29243.140213128987
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8069000323364657,
+        "standard_error": 0.02809647278961849,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30445.521759865864
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7878584679922405,
+        "standard_error": 0.03595995809874411,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 32732.80033172405
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6343713944794422,
+        "standard_error": 0.06343990281126274,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28231.316984399906
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7894651134065483,
+        "standard_error": 0.050179406798309324,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 50486.10364530528
+      }
+    },
+    "best_bpb": 0.7835365550801742,
+    "best_step": 63000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 114.955
+  },
+  {
+    "step": 66000,
+    "timestamp": 1797891809.2500443,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7801131634144551,
+    "macro_bpb": 0.7885153967913692,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7740409794144668,
+        "standard_error": 0.020586489395935506,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 52847.109243798615
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7527340255705933,
+        "standard_error": 0.030916493860414083,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34450.47001045344
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.951017556729174,
+        "standard_error": 0.04887289399784263,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19423.18474440628
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0154255530276266,
+        "standard_error": 0.05119590917275269,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 66352.34406575322
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6882737894777969,
+        "standard_error": 0.03929273313113603,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 38272.390663556
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7320007655118682,
+        "standard_error": 0.025319629815271725,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31214.28009244544
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.7003794524835382,
+        "standard_error": 0.014505907051724063,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 46225.59113042848
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6053506627785485,
+        "standard_error": 0.05690107226040888,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 33778.8257562966
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0056039506917605,
+        "standard_error": 0.023605557111419165,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53551.53939958178
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.814008677696071,
+        "standard_error": 0.0483970996659903,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25479.964118699758
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6602588988935076,
+        "standard_error": 0.04248923452898935,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42050.860845581396
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8978518624252143,
+        "standard_error": 0.03214265446394989,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30648.54970431526
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9490961945767906,
+        "standard_error": 0.029911924869784685,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 35013.4611489583
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7618318823100679,
+        "standard_error": 0.028783725522799678,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15973.33598221668
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6650624847171275,
+        "standard_error": 0.06283362125912281,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 29203.474894367977
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.808638384111409,
+        "standard_error": 0.028584722577317763,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30511.112322103283
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7841266662120987,
+        "standard_error": 0.03573267482443952,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 32577.756846746037
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6415589057681881,
+        "standard_error": 0.06161505360513121,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28551.18151689202
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7745318466401666,
+        "standard_error": 0.052217975933824594,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 49531.12483632744
+      }
+    },
+    "best_bpb": 0.7801131634144551,
+    "best_step": 66000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 115.516
+  },
+  {
+    "step": 69000,
+    "timestamp": 1797895345.852323,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7807208291609125,
+    "macro_bpb": 0.7886771923934601,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7781491343401512,
+        "standard_error": 0.021180130078406478,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 53127.590662640716
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7511354494500149,
+        "standard_error": 0.030649627957416437,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34377.307782055876
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9497946607442717,
+        "standard_error": 0.048908889667726434,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19398.208828378356
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.013418435924298,
+        "standard_error": 0.052658135560429115,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 66221.19026110134
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6858394448690168,
+        "standard_error": 0.04107686544507009,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 38137.025654309255
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.739692623643846,
+        "standard_error": 0.02551737261245154,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31542.279495554016
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6949434274964204,
+        "standard_error": 0.014516087422197224,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 45866.80923364631
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6266545518716836,
+        "standard_error": 0.05796933489507229,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 34967.59187460798
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.005051608274287,
+        "standard_error": 0.02392911300144283,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53522.12544718925
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8044964215882692,
+        "standard_error": 0.047570542324944974,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25182.213061548046
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6702172665213516,
+        "standard_error": 0.04612667679952056,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42685.093768559615
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8992889136817708,
+        "standard_error": 0.03147659190821816,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30697.60405137119
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9366169039971685,
+        "standard_error": 0.03023392849156749,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 34553.082993010685
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7673218150894798,
+        "standard_error": 0.02823263911468961,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 16088.443452567519
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6601938910048981,
+        "standard_error": 0.06357153438462415,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 28989.69068985606
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8095640906166222,
+        "standard_error": 0.028381287667365453,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30546.040586347
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7872063452569446,
+        "standard_error": 0.03529806866840452,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 32705.706882642236
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6313072643003778,
+        "standard_error": 0.061541419955155545,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28094.95454574105
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7739744068048703,
+        "standard_error": 0.05281006225437234,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 49495.47669327099
+      }
+    },
+    "best_bpb": 0.7801131634144551,
+    "best_step": 66000,
+    "is_best": false,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 115.399
+  },
+  {
+    "step": 72000,
+    "timestamp": 1797898856.1439025,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7782510799242045,
+    "macro_bpb": 0.7858768350104831,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.774746759009722,
+        "standard_error": 0.020650937156193327,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 52895.29585453945
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.750664092858399,
+        "standard_error": 0.030792374220269775,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34355.73514740397
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9414637151882668,
+        "standard_error": 0.04880623946197661,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19228.061081383654
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.008295914442964,
+        "standard_error": 0.05149050689958621,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 65886.46231694013
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6866314232146916,
+        "standard_error": 0.037736581124287634,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 38181.06467643407
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7268702654327024,
+        "standard_error": 0.025051478978659697,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 30995.50318123086
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6907157391360776,
+        "standard_error": 0.014424148599830761,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 45587.778498408305
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6383786253030204,
+        "standard_error": 0.054529402515643574,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 35621.80018384382
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0042471858498205,
+        "standard_error": 0.023292582893532726,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53479.2874500552
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.7963762368110748,
+        "standard_error": 0.048679366289358955,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 24928.03638944459
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6495378576979061,
+        "standard_error": 0.04142770738605877,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 41368.054431019606
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8973213073823573,
+        "standard_error": 0.03199279061872038,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30630.43898551811
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9381715422757267,
+        "standard_error": 0.03028310179817597,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 34610.43573267819
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.758523462687911,
+        "standard_error": 0.028332137291150555,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15903.968318008894
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6579978602717541,
+        "standard_error": 0.061974234918072434,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 28893.261061277768
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8065141719995381,
+        "standard_error": 0.028443507909130403,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30430.96268338376
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7906755505153873,
+        "standard_error": 0.03624227333382014,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 32849.840388402175
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6329353530201289,
+        "standard_error": 0.061464955395824826,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28167.40908755364
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7815928021017314,
+        "standard_error": 0.05029145465739831,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 49982.67123554606
+      }
+    },
+    "best_bpb": 0.7782510799242045,
+    "best_step": 72000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 114.846
+  },
+  {
+    "step": 75000,
+    "timestamp": 1797902420.9050314,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7797328727964684,
+    "macro_bpb": 0.7872171043588685,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7667143814866816,
+        "standard_error": 0.020802184994940572,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 52346.89086858036
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7532923700595829,
+        "standard_error": 0.03174855543351817,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34476.02383082028
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9440569484718532,
+        "standard_error": 0.048196863924573445,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19281.024193153826
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0035672546291983,
+        "standard_error": 0.05089104180698609,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 65577.47101570947
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6864147482022149,
+        "standard_error": 0.039653574316831953,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 38169.01617066308
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7316611851915799,
+        "standard_error": 0.02542942269014158,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31199.799567655347
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6927461529167831,
+        "standard_error": 0.014307523263783036,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 45721.787394471234
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6289145842867037,
+        "standard_error": 0.05960408809548896,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 35093.70264947711
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0042669547557712,
+        "standard_error": 0.02396165199466607,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53480.34020580976
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.7966731285819469,
+        "standard_error": 0.0480311942755652,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 24937.329646231934
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6718178067178697,
+        "standard_error": 0.046346034380774594,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42787.02968066066
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8957299881264249,
+        "standard_error": 0.03191088350540712,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30576.118635634175
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.941247992096223,
+        "standard_error": 0.029811277448658274,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 34723.93018864816
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7609196563697611,
+        "standard_error": 0.028769548288740766,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15954.209332657161
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6617330735858822,
+        "standard_error": 0.06126235377958699,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 29057.277542060987
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8038566241668066,
+        "standard_error": 0.027918056460081733,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30330.68950563332
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7853054738696782,
+        "standard_error": 0.03606440169288856,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 32626.732236682998
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.635339449144992,
+        "standard_error": 0.05970391104709602,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28274.3981484612
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.792867210158547,
+        "standard_error": 0.04966344113337382,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 50703.66691227679
+      }
+    },
+    "best_bpb": 0.7782510799242045,
+    "best_step": 72000,
+    "is_best": false,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 116.693
+  },
+  {
+    "step": 78000,
+    "timestamp": 1797905938.7610462,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7779357218252009,
+    "macro_bpb": 0.7858737150185907,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.76787774505316,
+        "standard_error": 0.020714525077998713,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 52426.31870654114
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7506472171313218,
+        "standard_error": 0.02992303192937408,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34354.96279394335
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9454146117971383,
+        "standard_error": 0.04905193552385254,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19308.752540965208
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0131996108227348,
+        "standard_error": 0.05149539120977314,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 66206.89127247942
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6853060725464827,
+        "standard_error": 0.03924047486471209,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 38107.36676825368
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7277242222637237,
+        "standard_error": 0.025444313173201123,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31031.917962425403
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6909561133556847,
+        "standard_error": 0.014083215431015357,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 45603.64338472736
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6467791379251339,
+        "standard_error": 0.05368319946310818,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 36090.55237918047
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 1.0016749670376908,
+        "standard_error": 0.023640102813376657,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53342.30879462395
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8014893885412903,
+        "standard_error": 0.04862503608322366,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25088.087413701607
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6521689591531404,
+        "standard_error": 0.04172536589441859,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 41535.625184477205
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8937677666918641,
+        "standard_error": 0.031145652634259266,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30509.137384400186
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9433862237615465,
+        "standard_error": 0.030699909110873544,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 34802.81248927172
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7596272913583417,
+        "standard_error": 0.029013227618500927,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15927.112303747754
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6600133418227137,
+        "standard_error": 0.0613628748097202,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 28981.762617486493
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8005344365154234,
+        "standard_error": 0.027765181992178273,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30205.33849264889
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.787169371051838,
+        "standard_error": 0.03659418631685921,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 32704.170732023387
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6319083756211747,
+        "standard_error": 0.06058882937774833,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28121.705695600598
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7719557329028203,
+        "standard_error": 0.05103891200079651,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 49366.38298398066
+      }
+    },
+    "best_bpb": 0.7779357218252009,
+    "best_step": 78000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 115.889
+  },
+  {
+    "step": 81000,
+    "timestamp": 1797909475.136538,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7744469129583581,
+    "macro_bpb": 0.7826294574452874,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7661808508182385,
+        "standard_error": 0.02059550046710473,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 52310.46443345614
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7513002349871744,
+        "standard_error": 0.03142765380867807,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34384.84954184515
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9408903763588796,
+        "standard_error": 0.048140184493943576,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19216.351448974106
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0067775022891892,
+        "standard_error": 0.051928638593863485,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 65787.24262982424
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6780023690548618,
+        "standard_error": 0.04224407353856377,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 37701.23450287398
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7317321774991274,
+        "standard_error": 0.025391326073748985,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31202.826851063513
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6918633105074178,
+        "standard_error": 0.01410534429978988,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 45663.51910561266
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6259510470679374,
+        "standard_error": 0.061164695154029405,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 34928.336005827085
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 0.9959728672497979,
+        "standard_error": 0.023241423033924635,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 53038.65423833304
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8008661111333645,
+        "standard_error": 0.047699431067894676,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25068.577688037632
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6555790435676062,
+        "standard_error": 0.041629825601186415,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 41752.80814925768
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8941191279022793,
+        "standard_error": 0.03176142409017256,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30521.131246608693
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9316042715480435,
+        "standard_error": 0.030348855624384774,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 34368.16010267109
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7557497194329266,
+        "standard_error": 0.02894023977482076,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15845.811218038323
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6593796318599798,
+        "standard_error": 0.061800209894211436,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 28953.935859231024
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8051654368609963,
+        "standard_error": 0.028341511172429182,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30380.07292831724
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7844716890846416,
+        "standard_error": 0.03581279088056433,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 32592.091356376437
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6315091126510453,
+        "standard_error": 0.059641016074278484,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28103.93736687716
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.762844811586954,
+        "standard_error": 0.05232557200387042,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 48783.74176267038
+      }
+    },
+    "best_bpb": 0.7744469129583581,
+    "best_step": 81000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 115.109
+  },
+  {
+    "step": 84000,
+    "timestamp": 1797913005.380009,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7767378605239202,
+    "macro_bpb": 0.7852321853445905,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.765670219942625,
+        "standard_error": 0.02066216365060407,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 52275.60146575226
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7453571549747628,
+        "standard_error": 0.03057969486989206,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 34112.851873635445
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9456396448916662,
+        "standard_error": 0.0487584987001614,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19313.348522750923
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.007102294234772,
+        "standard_error": 0.04989211492482035,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 65808.46595521609
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6744737597022757,
+        "standard_error": 0.04172059468291733,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 37505.02142937642
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.736235105524904,
+        "standard_error": 0.025767516764972725,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 31394.8425746187
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6935992787609662,
+        "standard_error": 0.014114549647915614,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 45778.09436680768
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6432558662463581,
+        "standard_error": 0.05734970394293734,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 35893.95231338853
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 0.9921116831603787,
+        "standard_error": 0.02369413177617022,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 52833.03417115715
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8365429341808173,
+        "standard_error": 0.04453176626801823,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 26185.3276638379
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6654172691725377,
+        "standard_error": 0.04496018290418323,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42379.389413930854
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8932932781183295,
+        "standard_error": 0.031494597636298007,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30492.94051803648
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9317909008982382,
+        "standard_error": 0.030865947184222274,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 34375.045115528206
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7549872359474904,
+        "standard_error": 0.028701116346254916,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15829.824219887454
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6569065423400411,
+        "standard_error": 0.0613104728738531,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 28845.340337206086
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.7987770865426819,
+        "standard_error": 0.027380772513033124,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30139.03110054249
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7814772508141958,
+        "standard_error": 0.036848377734085516,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 32467.682780478335
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.632823756215244,
+        "standard_error": 0.06250370259830691,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 28162.44271485687
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7639502598789355,
+        "standard_error": 0.052342240898900376,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 48854.4349143952
+      }
+    },
+    "best_bpb": 0.7744469129583581,
+    "best_step": 81000,
+    "is_best": false,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 116.061
+  },
+  {
+    "step": 87000,
+    "timestamp": 1797916941.8079967,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.768939352895386,
+    "macro_bpb": 0.7767572714243606,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7539454606125393,
+        "standard_error": 0.020348263926493054,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 51475.101681305445
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7379152334135706,
+        "standard_error": 0.03014454622304148,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 33772.256541347044
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9346889353903071,
+        "standard_error": 0.0492561982354983,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 19089.69581284854
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0092020105483104,
+        "standard_error": 0.050861607902145944,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 65945.67059701476
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6543256059658575,
+        "standard_error": 0.04968639795219254,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 36384.65621608733
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7255306611071707,
+        "standard_error": 0.026664240575087813,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 30938.37921825118
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6864134914632057,
+        "standard_error": 0.01430898105319951,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 45303.82679028379
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.6352797942218131,
+        "standard_error": 0.05733214618148975,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 35448.88408483463
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 0.9911926164238873,
+        "standard_error": 0.023782227145280842,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 52784.091007681905
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.7906957632995427,
+        "standard_error": 0.0482471067072764,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 24750.227153232605
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6645784363966745,
+        "standard_error": 0.045231007027478065,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 42325.965461009284
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.885701766377241,
+        "standard_error": 0.031768436280082496,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30233.801082384838
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9393756584957444,
+        "standard_error": 0.030773992657646465,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 34654.85723255284
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7520785271466045,
+        "standard_error": 0.029191656606380453,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15768.83729609254
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6430903756141927,
+        "standard_error": 0.06142764269278307,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 28238.660382485246
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8069745218578931,
+        "standard_error": 0.028199259132587064,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30448.332358768595
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7746857346679493,
+        "standard_error": 0.03643301169919351,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 32185.51872310483
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.6088885403963453,
+        "standard_error": 0.060815119422470885,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 27097.258075773578
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7638250236640002,
+        "standard_error": 0.04892930518587969,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 48846.42608864724
+      }
+    },
+    "best_bpb": 0.768939352895386,
+    "best_step": 87000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 120.824
+  },
+  {
+    "step": 90000,
+    "timestamp": 1797921092.5401335,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7566173152791463,
+    "macro_bpb": 0.765641419650831,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7417457509829153,
+        "standard_error": 0.019718593093517915,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 50642.17499565752
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7334411759836228,
+        "standard_error": 0.030574793517326462,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 33567.491808945546
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9277467155042246,
+        "standard_error": 0.049023824693127015,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 18947.910817997945
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 1.0003738699697733,
+        "standard_error": 0.05067823371769733,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 65368.80130375994
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.63578473436187,
+        "standard_error": 0.04774903809541116,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 35353.66608960143
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7235044524483702,
+        "standard_error": 0.02662415597787733,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 30851.97678866177
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6791400196660511,
+        "standard_error": 0.014344219515335765,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 44823.771968284454
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.5788863010524257,
+        "standard_error": 0.057008646981643686,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 32302.103059083118
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 0.9884627096384939,
+        "standard_error": 0.023889325402738127,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 52638.71497701435
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.8026600173088949,
+        "standard_error": 0.047077962051746025,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 25124.73024050697
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6442855271032764,
+        "standard_error": 0.04034069293000649,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 41033.541676523004
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8820688853367253,
+        "standard_error": 0.03210805609632598,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 30109.791165159346
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9287660355207662,
+        "standard_error": 0.03213823643580242,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 34263.45368045542
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.741644457277099,
+        "standard_error": 0.02936718251612064,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15550.066058556302
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6314836255372491,
+        "standard_error": 0.06194372645012602,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 27728.99784360156
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.8011304381031784,
+        "standard_error": 0.028074712320839242,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30227.82650675439
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7584775748291025,
+        "standard_error": 0.03521332199901267,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 31512.125618501086
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.5924040074099286,
+        "standard_error": 0.060599402741124915,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 26363.64984543839
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7551806753318208,
+        "standard_error": 0.048911896076065706,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 48293.62209714294
+      }
+    },
+    "best_bpb": 0.7566173152791463,
+    "best_step": 90000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 114.818
+  },
+  {
+    "step": 93000,
+    "timestamp": 1797925266.677124,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7485259785036256,
+    "macro_bpb": 0.7575903321736095,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.736182486854651,
+        "standard_error": 0.019835651637287142,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 50262.347008564524
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7298042304563692,
+        "standard_error": 0.030321165852181975,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 33401.03927915413
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9201066498045241,
+        "standard_error": 0.0486154838378317,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 18791.873312176223
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 0.9908031308042593,
+        "standard_error": 0.05049809752438367,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 64743.40737292935
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6311458410976977,
+        "standard_error": 0.04764705911337747,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 35095.714184462566
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7143286557974189,
+        "standard_error": 0.026469164411752493,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 30460.69866406331
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6756378936272516,
+        "standard_error": 0.014163963602790276,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 44592.62891321235
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.5591495846306752,
+        "standard_error": 0.05647894281527871,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 31200.785845764665
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 0.9844046727891316,
+        "standard_error": 0.023301278939362163,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 52422.6118878468
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.7794815416305267,
+        "standard_error": 0.04747798185656173,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 24399.201453415244
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6363811266271001,
+        "standard_error": 0.0398578601964916,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 40530.12272215758
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8777106088270622,
+        "standard_error": 0.03218520305120181,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 29961.019569507967
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.925182522716961,
+        "standard_error": 0.03166292931268196,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 34131.25297514253
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.734459469254881,
+        "standard_error": 0.029070550946234456,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15399.418349564283
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6236462249014766,
+        "standard_error": 0.0615621287849181,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 27384.850732670715
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.7990109563344711,
+        "standard_error": 0.028107686125956124,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 30147.855350820773
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7534234805331761,
+        "standard_error": 0.03782323389619847,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 31302.145442914654
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.5844768736399887,
+        "standard_error": 0.06027800176812902,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 26010.870025628647
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7388803609709579,
+        "standard_error": 0.04935199831506896,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 47251.22092412265
+      }
+    },
+    "best_bpb": 0.7485259785036256,
+    "best_step": 93000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 120.929
+  },
+  {
+    "step": 96000,
+    "timestamp": 1797929443.8664954,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.742461734835135,
+    "macro_bpb": 0.7516420016817161,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7306888550566712,
+        "standard_error": 0.019933056609542307,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 49887.27312036721
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7226527809214944,
+        "standard_error": 0.030305080091390286,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 33073.73801554283
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9143652230549003,
+        "standard_error": 0.04839758829538729,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 18674.612814023116
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 0.9834067200366059,
+        "standard_error": 0.050741302429635246,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 64260.0935636169
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6124027060590788,
+        "standard_error": 0.05108504088779134,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 34053.476927393596
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.7002404796513899,
+        "standard_error": 0.027072736160817398,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 29859.944816618423
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6731524845905303,
+        "standard_error": 0.014105532012411853,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 44428.589974725575
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.5653330980003145,
+        "standard_error": 0.055095019733513204,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 31545.828535097917
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 0.9823129104551022,
+        "standard_error": 0.023057945535118706,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 52311.21903485703
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.7716163549880385,
+        "standard_error": 0.047178149111480314,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 24153.006690474023
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6384893987367962,
+        "standard_error": 0.04115385411365733,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 40664.395288961336
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.875057081204962,
+        "standard_error": 0.03096946235634065,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 29870.440291766048
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9233221582883211,
+        "standard_error": 0.03260297595862888,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 34062.621578222715
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7303141351299716,
+        "standard_error": 0.029194811434350217,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15312.503091390854
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6176981785247213,
+        "standard_error": 0.061299251708404785,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 27123.66681833823
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.794008987662158,
+        "standard_error": 0.028207838465233587,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 29959.1237360579
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7483621689206834,
+        "standard_error": 0.03871779007809087,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 31091.865412732906
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.5781582123129261,
+        "standard_error": 0.05989147348714678,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 25729.671767961696
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7196160983579397,
+        "standard_error": 0.05069454571237413,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 46019.2759750488
+      }
+    },
+    "best_bpb": 0.742461734835135,
+    "best_step": 96000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 119.996
+  },
+  {
+    "step": 99000,
+    "timestamp": 1797933763.012483,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7363390995976844,
+    "macro_bpb": 0.7461026280787509,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7251101768168856,
+        "standard_error": 0.019899120810800402,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 49506.39274553619
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7171071095834977,
+        "standard_error": 0.029359048733969464,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 32819.92859863403
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9125093537133174,
+        "standard_error": 0.04843996339253661,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 18636.7093149468
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 0.968326090463062,
+        "standard_error": 0.05051580699914207,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 63274.65930976301
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.6110589140727216,
+        "standard_error": 0.04993869154607506,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 33978.75356489066
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.6887169318841179,
+        "standard_error": 0.02670411214523637,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 29368.552915662174
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6698923173210952,
+        "standard_error": 0.014306036824714066,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 44213.41638749465
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.5567769133056667,
+        "standard_error": 0.055527674592604444,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 31068.389771567676
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 0.9793861440291736,
+        "standard_error": 0.023058795335280546,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 52155.35961578487
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.7804332934710463,
+        "standard_error": 0.04769743992820021,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 24428.99303108611
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6333289120975054,
+        "standard_error": 0.040482467925856275,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 40335.73193292333
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.8683814716025994,
+        "standard_error": 0.03191795441159255,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 29642.56555956694
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9192418911783903,
+        "standard_error": 0.032573642340995315,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 33912.09492481575
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7264696718196804,
+        "standard_error": 0.02911116934920038,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15231.896194314852
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6137565832739337,
+        "standard_error": 0.061914722413776845,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 26950.58792636149
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.7892620169966397,
+        "standard_error": 0.027825766747736957,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 29780.013570115785
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7441463269990329,
+        "standard_error": 0.03846381213828579,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 30916.71173036764
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.5628762595572855,
+        "standard_error": 0.06141567918878094,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 25049.581751073183
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7091695553106174,
+        "standard_error": 0.05077572604945871,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 45351.222066059076
+      }
+    },
+    "best_bpb": 0.7363390995976844,
+    "best_step": 99000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 119.998
+  },
+  {
+    "step": 102000,
+    "timestamp": 1797937928.5584342,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7288658522132374,
+    "macro_bpb": 0.7393271056907782,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7206324805602295,
+        "standard_error": 0.019808757947847335,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 49200.681149471784
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7148331465882702,
+        "standard_error": 0.02945895007927527,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 32715.855856721533
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9077333075590772,
+        "standard_error": 0.048075080511537555,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 18539.165346231155
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 0.932692493987372,
+        "standard_error": 0.06099371034707391,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 60946.204361386444
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.5990889322371536,
+        "standard_error": 0.05132585503554569,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 33313.146610143616
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.6827528305936952,
+        "standard_error": 0.027611609857829726,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 29114.229236029423
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6654936097931067,
+        "standard_error": 0.014418121972336892,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 43923.098253560085
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.5542345335943415,
+        "standard_error": 0.055070854403958286,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 30926.523896867853
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 0.9747833591605256,
+        "standard_error": 0.022810543529285004,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 51910.246999558934
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.7694085368466411,
+        "standard_error": 0.0470123353391485,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 24083.89793455432
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6293008332656789,
+        "standard_error": 0.039911129619832314,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 40079.18986629457
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.864858083741925,
+        "standard_error": 0.03217659204131439,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 29522.29323793498
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9145181247433277,
+        "standard_error": 0.032693752016632605,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 33737.82869817202
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.7232230384385684,
+        "standard_error": 0.02903825713505467,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15163.824002783133
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6090068358690963,
+        "standard_error": 0.061778742655568084,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 26742.02236706558
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.785451399536014,
+        "standard_error": 0.02764252458269905,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 29636.233384012598
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7397649980408121,
+        "standard_error": 0.03818359083665235,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 30734.682632752534
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.5590868911419569,
+        "standard_error": 0.06027634506715544,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 24880.944164582386
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.7003515724269943,
+        "standard_error": 0.05144720770029634,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 44787.31418685699
+      }
+    },
+    "best_bpb": 0.7288658522132374,
+    "best_step": 102000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 120.158
+  },
+  {
+    "step": 105000,
+    "timestamp": 1797942103.264376,
+    "convention": "primeval-bpb/1: content-only, doc-start given, raw document bytes, parts encoded separately",
+    "micro_bpb": 0.7252392548195368,
+    "macro_bpb": 0.7359832406332351,
+    "documents": 455,
+    "bytes": 1286506,
+    "domains": {
+      "cp-arxiv-papers": {
+        "bits_per_byte": 0.7169472281988243,
+        "standard_error": 0.019544591295457478,
+        "documents": 24,
+        "bytes": 98499,
+        "tokens": 24671,
+        "nll_nats": 48949.073108924014
+      },
+      "cp-doab-books": {
+        "bits_per_byte": 0.7121481656337045,
+        "standard_error": 0.029500405385504982,
+        "documents": 24,
+        "bytes": 66028,
+        "tokens": 15102,
+        "nll_nats": 32592.972005704185
+      },
+      "cp-github-archive": {
+        "bits_per_byte": 0.9047577724347564,
+        "standard_error": 0.04843346075009338,
+        "documents": 24,
+        "bytes": 29465,
+        "tokens": 8332,
+        "nll_nats": 18478.394261592166
+      },
+      "cp-gutenberg": {
+        "bits_per_byte": 0.9237973936236581,
+        "standard_error": 0.06318201544826171,
+        "documents": 23,
+        "bytes": 94272,
+        "tokens": 25066,
+        "nll_nats": 60364.959623086565
+      },
+      "cp-libretexts": {
+        "bits_per_byte": 0.5929407140530618,
+        "standard_error": 0.05226864113536318,
+        "documents": 24,
+        "bytes": 80223,
+        "tokens": 17535,
+        "nll_nats": 32971.266660879715
+      },
+      "cp-pressbooks": {
+        "bits_per_byte": 0.6834593869494832,
+        "standard_error": 0.02751943366390824,
+        "documents": 24,
+        "bytes": 61520,
+        "tokens": 13564,
+        "nll_nats": 29144.358505054497
+      },
+      "cp-pubmed": {
+        "bits_per_byte": 0.6627665196803227,
+        "standard_error": 0.014359889931828521,
+        "documents": 24,
+        "bytes": 95219,
+        "tokens": 21688,
+        "nll_nats": 43743.108175207024
+      },
+      "cp-regulations": {
+        "bits_per_byte": 0.5497274696841383,
+        "standard_error": 0.05498830783781147,
+        "documents": 24,
+        "bytes": 80503,
+        "tokens": 20324,
+        "nll_nats": 30675.027804014084
+      },
+      "cp-stackexchange": {
+        "bits_per_byte": 0.9736990167584553,
+        "standard_error": 0.022618349195733797,
+        "documents": 24,
+        "bytes": 76828,
+        "tokens": 17347,
+        "nll_nats": 51852.50239262181
+      },
+      "cp-stackv2-edu": {
+        "bits_per_byte": 0.7681306619627528,
+        "standard_error": 0.04692151838069558,
+        "documents": 24,
+        "bytes": 45159,
+        "tokens": 12869,
+        "nll_nats": 24043.898107670633
+      },
+      "cp-uspto-patents": {
+        "bits_per_byte": 0.6260428338051145,
+        "standard_error": 0.03989296553208678,
+        "documents": 24,
+        "bytes": 91883,
+        "tokens": 20583,
+        "nll_nats": 39871.69295533924
+      },
+      "cp-wikimedia": {
+        "bits_per_byte": 0.863487274149669,
+        "standard_error": 0.031941892001672474,
+        "documents": 24,
+        "bytes": 49247,
+        "tokens": 11934,
+        "nll_nats": 29475.500077858524
+      },
+      "dclm-baseline": {
+        "bits_per_byte": 0.9110085787032817,
+        "standard_error": 0.03279332715388027,
+        "documents": 24,
+        "bytes": 53223,
+        "tokens": 13231,
+        "nll_nats": 33608.35672828553
+      },
+      "dolmino-pes2o": {
+        "bits_per_byte": 0.721431123195887,
+        "standard_error": 0.028971161212431294,
+        "documents": 24,
+        "bytes": 30249,
+        "tokens": 6297,
+        "nll_nats": 15126.252899646555
+      },
+      "finemath-4plus": {
+        "bits_per_byte": 0.6065240649677819,
+        "standard_error": 0.06143898272089764,
+        "documents": 24,
+        "bytes": 63350,
+        "tokens": 21875,
+        "nll_nats": 26633.001727123992
+      },
+      "fineweb-edu-350bt": {
+        "bits_per_byte": 0.7816045475026204,
+        "standard_error": 0.027637441674244836,
+        "documents": 24,
+        "bytes": 54435,
+        "tokens": 12091,
+        "nll_nats": 29491.086014330962
+      },
+      "fineweb-edu-350bt-stage2": {
+        "bits_per_byte": 0.7357628189355618,
+        "standard_error": 0.03829435455834204,
+        "documents": 24,
+        "bytes": 59939,
+        "tokens": 13057,
+        "nll_nats": 30568.405903027466
+      },
+      "infiwebmath-4plus": {
+        "bits_per_byte": 0.5537231841518199,
+        "standard_error": 0.06064665742478591,
+        "documents": 24,
+        "bytes": 64204,
+        "tokens": 22728,
+        "nll_nats": 24642.244069389322
+      },
+      "physical-engineering-shelf": {
+        "bits_per_byte": 0.6957228176405724,
+        "standard_error": 0.051371039979652755,
+        "documents": 24,
+        "bytes": 92260,
+        "tokens": 23951,
+        "nll_nats": 44491.306434357786
+      }
+    },
+    "best_bpb": 0.7252392548195368,
+    "best_step": 105000,
+    "is_best": true,
+    "probe_first_token_eos_rate": 0.0,
+    "eval_seconds": 120.683
+  }
+]

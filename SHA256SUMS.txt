@@ -1,0 +1,3 @@
+# Primordia Origo v0.1 Artifact Checksums (SHA-256)
+59536d8fd1c1b730a7fce3942cc22885b3ed34ffc122c6149851a8adec5e1013  origo_v0.1_bf16.pt
+b993c1b09eb69512d652b28ed14dca96a692c8dccf98bbee3e1e438ddaa5a165  primetok-d0-64k.json

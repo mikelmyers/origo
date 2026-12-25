@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "primordia-origo"
+version = "0.1.0"
+description = "Primordia Origo v0.1 — 1.34B / 311M-active from-scratch Sparse MoE inference, tokenizer, and OpenAI-compatible CPU/GPU serving runtime."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "Primordia Systems"}]
+dependencies = [
+    "torch>=2.4",
+]
+
+[project.optional-dependencies]
+fast = ["tokenizers>=0.19"]
+figures = ["matplotlib>=3.8", "numpy>=1.26"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+origo-chat = "primepost.chat_origo:main"
+origo-serve = "primepost.serve_origo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["primelm*", "primetok*", "primepost*"]
