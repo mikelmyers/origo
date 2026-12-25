@@ -147,7 +147,7 @@ def make_fast_encode(tok: Any) -> FastEncoder:
                 encode_batch_fn=lambda texts, _r=rust, _feb=_primetok_fast_encode_batch: _feb(_r, list(texts)),
                 is_rust=True,
             )
-        except ImportError:
+        except (ImportError, AttributeError, RuntimeError, TypeError):
             enc = None
 
     if enc is None:
