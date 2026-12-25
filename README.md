@@ -1,6 +1,6 @@
 # Primordia Origo v0.1
 
-**A from-scratch 1.34B / 311M-active Sparse Mixture-of-Experts language model trained on 112B non-synthetic human tokens for ~\$975—running at 13–24 tok/s on pure CPU in 2.50 GiB RAM.**
+**A from-scratch 1.34B / 311M-active Sparse Mixture-of-Experts language model trained on 112B non-synthetic human tokens for ~\$975. Runs at 13–24 tok/s on pure CPU in 2.50 GiB RAM.**
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-myers092%2Forigo--v0.1-yellow.svg)](https://huggingface.co/myers092/origo-v0.1)
@@ -80,7 +80,8 @@ At `112B` tokens and `311M` active parameters, `Origo v0.1` outperforms `Pythia-
 ## Honest Limitations (Why `v0.1` Is a Research Root, Not a Finished Agent)
 
 - **Scale gap vs. 9T–18T industrial SLMs:** Heavily overtrained or frontier-distilled models (`Qwen2.5-0.5B-Inst` at `18T` tokens, `Llama-3.2-1B-Inst` at `9T` distilled from 8B/70B) lead `Origo v0.1` substantially on raw MMLU, GSM8K, and HumanEval.
-- **Multi-turn tool-calling (`origo-gate-v1`):** Scored **1 / 18** (`DP-01` pass) with **0 safety red flags** on Primordia's frozen multi-turn production seat exam, diagnosing tool-mode lock-in on prose prompts, cross-tool schema bleed under `additionalProperties: false`, and missing multi-turn tool-repair training—the exact targets for **`Origo v0.2`**.
+- **Multi-turn tool-calling (`origo-gate-v1`):** Scored **1 / 18** (`DP-01` pass) with **0 safety red flags** on Primordia's frozen multi-turn production seat exam, diagnosing tool-mode lock-in on prose prompts, cross-tool schema bleed under `additionalProperties: false`, and missing multi-turn tool-repair training (the main targets for **`Origo v0.2`**).
+- **Reproducing `lm-eval 0.4.13`:** All 15 paired tasks ran via standard `lm-eval 0.4.13` (13 full test sets, plus bounded `n=150` GSM8K raw and `n=1,000` MMLU-Pro alongside full `n=1,319` GSM8K chat). Always prepend `<|doc_start|>` (BOS ID `2`) when evaluating `PrimeLM` outside this runtime.
 - **Small-model reasoning limits:** Occasional multi-step arithmetic slips, ungrounded parameter invention on under-specified physics prompts (vs. clean abstention on grounded `<|record_start|>` passages), and rare orphan `<|think_end|>` tags.
 
 See the full [Technical White Paper (`paper/ORIGO_V01_TECHNICAL_REPORT.md`)](paper/ORIGO_V01_TECHNICAL_REPORT.md) for all 9 figures, full 19-domain BPB tables, RLVR Phase 2 rollback forensics, and verbatim qualitative traces.
